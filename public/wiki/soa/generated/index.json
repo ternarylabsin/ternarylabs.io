@@ -2313,6 +2313,15 @@
       "type": "hediff",
       "visibility": "public"
     },
+    "SoA_DeathstillExtraction": {
+      "inCatalog": false,
+      "name": "SoA_DeathstillExtraction",
+      "path": "entities/other/SoA_DeathstillExtraction.json",
+      "searchable": false,
+      "slug": "soa-deathstillextraction",
+      "type": "sound",
+      "visibility": "technical"
+    },
     "SoA_DeathstillIneligible": {
       "inCatalog": false,
       "name": "allow desiccated or processed remains",

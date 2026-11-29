@@ -1,21 +1,21 @@
 {
   "counts": {
     "catalogEntities": 392,
-    "entities": 546,
+    "entities": 547,
     "hiddenEntities": 0,
     "mechanics": 10,
     "publicEntities": 392,
-    "technicalEntities": 154
+    "technicalEntities": 155
   },
   "frozen": true,
-  "generatedAtUtc": "2026-11-28T20:26:26Z",
+  "generatedAtUtc": "2026-11-29T23:33:32Z",
   "generator": {
     "name": "SoA Wiki Extractor",
     "version": "1.1.0"
   },
   "repository": {
-    "branch": "codex/biotech-total-conversion",
-    "commit": "cc536bdb5092904c9e8077295bb609f31037542b",
+    "branch": "main",
+    "commit": "d1d8384dc3d3ea2745385f7efe1799dd78450b0a",
     "name": "justinternarylabs/SandsOfArrakis"
   },
   "rimworld": {
@@ -32,8 +32,8 @@
   },
   "schemaVersion": "1.1.0",
   "sourceInputs": {
-    "files": 1909,
+    "files": 1911,
     "note": "Digest of actual mod and wiki inputs; repository.commit is the base revision, not proof of a clean working tree.",
-    "sha256": "2334896fe7592417ec95ff4f7d22740214e1b5af641cba3470b886743080299d"
+    "sha256": "26c31ed67513132882c665e03e78ba00cff720b8c7942f3a5152e00ee0eb9438"
   }
 }

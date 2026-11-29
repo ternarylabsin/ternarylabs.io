@@ -44,7 +44,8 @@
   "id": "SoA_Building_Deathstill",
   "name": "deathstill",
   "notes": [
-    "Inherits from parent Def 'BenchBase'."
+    "Inherits from parent Def 'BenchBase'.",
+    "The deathstill plays its extraction recording while a colonist works the reclamation bill. Playback stops when work is interrupted or completed, and is muted while paused."
   ],
   "relationships": {
     "builds": [],
