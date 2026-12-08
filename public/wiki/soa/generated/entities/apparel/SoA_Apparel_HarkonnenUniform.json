@@ -230,7 +230,7 @@
     "playerCraftable": true,
     "tradeable": true
   },
-  "description": "A fitted House duty uniform with reinforced seams and a utility belt. Suitable for ordinary colony work. Charcoal ribs and severe industrial panels identify Harkonnen service.",
+  "description": "Worn against the skin, this duty uniform replaces a stillsuit and does not reclaim water. It fits beneath House field armor or a court mantle. Pack drinking water for desert work.\n\nCraft this piece at a native tailoring bench after its listed research, or buy it from Harkonnen caravan and settlement traders when relations permit trade.",
   "display": {
     "featuredStats": [
       "Mass",
@@ -290,7 +290,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "apparel": {
       "bodyPartGroups": [

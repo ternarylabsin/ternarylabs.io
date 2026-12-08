@@ -47,7 +47,7 @@
     "playerCraftable": true,
     "tradeable": true
   },
-  "description": "A sealed House field helmet. Its recessed visor protects the face without providing stillsuit water recovery. Charcoal ribs and severe industrial panels identify Harkonnen service.",
+  "description": "The House helmet protects the head and occupies the overhead layer. Other overhead headgear may conflict; it does not replace the body stillsuit.\n\nCraft this piece at a native tailoring bench after its listed research, or buy it from Harkonnen caravan and settlement traders when relations permit trade.",
   "display": {
     "featuredStats": [
       "Mass",
@@ -107,7 +107,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "apparel": {
       "bodyPartGroups": [

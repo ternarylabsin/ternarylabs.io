@@ -59,7 +59,7 @@
     "SoA_Water",
     "SoA_WaterRation"
   ],
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": [
     {
       "body": "A ration beneath a windtrap is only the beginning of a drink. Someone must carry it into shelter, keep it accessible and take it out again when a caravan leaves. A sietch’s water discipline lives in those ordinary journeys between collector, store and person.\n\nColonists and Arrakis livestock need water separately from food. Windtraps, condensers and rare wild harvests supply physical rations; a full pantry cannot take their place. Prison rooms and sickbeds need a route into that same supply.",

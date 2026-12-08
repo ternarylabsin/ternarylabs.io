@@ -56,7 +56,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "campaignRhythm": {
       "body": "Alternate construction and replenishment with trips for spice or trade. A new room, bed or workshop creates continuing supply and hauling work. Leave enough capacity at home to maintain the water and food loop while an expedition is away."

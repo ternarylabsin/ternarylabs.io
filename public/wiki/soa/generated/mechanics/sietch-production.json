@@ -57,7 +57,7 @@
     "Native construction costs, recipe gates and expedition scale are audited in Docs/INDUSTRY_BALANCE_20261019.md. The industry entity records are bounded patch-authored views; Core costs and inherited statistics are not resolved there."
   ],
   "relatedEntities": [],
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": [
     {
       "body": "The arrival letter is soon behind the settlers, but their field guide remains available under Options → Mod options → Sands of Arrakis → Open the sietch field guide. It gathers the practical steps for water, food, cooling, textiles, safe rock, combat, care and trade in one place.\n\nThe pages below follow the life those instructions make possible: a shelter becoming a workshop, then a settlement able to send people beyond its doors.",

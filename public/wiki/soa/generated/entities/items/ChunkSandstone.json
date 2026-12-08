@@ -61,7 +61,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "use": {
       "body": "Move chunks out of busy paths and into a chunk stockpile near the stonecutting work area. Raw stone obstructs movement and lowers indoor cleanliness and beauty. Choose a bill for the stone actually available: terrain and mining sources determine the supply, and a map does not guarantee every rock type."

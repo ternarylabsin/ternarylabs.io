@@ -1,0 +1,79 @@
+{
+  "assets": {
+    "primary": null,
+    "variantGroups": {},
+    "variants": []
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": null,
+    "playerCraftable": null,
+    "tradeable": null
+  },
+  "description": "",
+  "display": {
+    "featuredStats": [],
+    "preferredAsset": null,
+    "preferredUnits": {},
+    "searchable": true,
+    "sectionOrder": [
+      "baseStats"
+    ],
+    "sectionTitles": {
+      "baseStats": "Base stats"
+    }
+  },
+  "id": "SoA_RepairOrnithopter",
+  "name": "SoA_RepairOrnithopter",
+  "notes": [
+    "Also defined as WorkGiverDef."
+  ],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [],
+    "relatedMechanics": [],
+    "research": [],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.2.0",
+  "sections": {},
+  "slug": "soa-repairornithopter",
+  "source": {
+    "code": [
+      {
+        "path": "Source/SandsOfArrakis/Transport/SoAOrnithopter.cs",
+        "purpose": "References SoA_RepairOrnithopter"
+      }
+    ],
+    "defs": [
+      {
+        "defName": "SoA_RepairOrnithopter",
+        "kind": "JobDef",
+        "path": "Defs/ThingDefs_Buildings/Ornithopter.xml"
+      },
+      {
+        "defName": "SoA_RepairOrnithopter",
+        "kind": "WorkGiverDef",
+        "path": "Defs/ThingDefs_Buildings/Ornithopter.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {},
+    "resolved": {}
+  },
+  "subtype": "job",
+  "summary": "",
+  "type": "other",
+  "visibility": {
+    "wiki": "technical"
+  },
+  "warnings": []
+}

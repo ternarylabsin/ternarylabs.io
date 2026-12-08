@@ -61,7 +61,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "use": {
       "body": "The new sprite represents the existing wood item. Its material properties, fuel behavior and compatible recipes are unchanged. It also remains a wood item when obtained from another compatible source."

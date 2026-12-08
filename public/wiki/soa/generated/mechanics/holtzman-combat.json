@@ -32,7 +32,7 @@
   "id": "mechanic.holtzman-combat",
   "name": "Holtzman combat and equipment",
   "relatedEntities": [],
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": [
     {
       "body": "An enabled belt stands ready while its wearer is idle and raises when they are drafted, fighting or struck. Recent combat keeps it active for 15 seconds after an attack, even if the pawn is undrafted. Sleeping and incapacitated pawns have no active field.\n\nFast projectiles, spring-loaded spike strikes and hurried melee blows spend field energy instead of wounding the wearer. The base cost is 0.012 energy per damage point, modified by the weapon’s shield-load profile. Each blocked hit delays recharge for twelve seconds. The hit that exhausts the reserve is still stopped, followed by a 30-second overload recovery.\n\nThe field lowers for ranged aiming, bursts and recovery. It remains down for at least one second and through the weapon’s cooldown plus half a second, leaving the shooter vulnerable. Toggling does not erase this delay or refill the reserve. Heat, explosions and EMP bypass the field; on exposed sand, an operating field also emits vibration that can attract a Maker.",

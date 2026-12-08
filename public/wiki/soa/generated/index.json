@@ -1737,6 +1737,15 @@
       "type": "other",
       "visibility": "technical"
     },
+    "SoA_Base_Atreides": {
+      "inCatalog": true,
+      "name": "Atreides provisioning factor",
+      "path": "entities/other/SoA_Base_Atreides.json",
+      "searchable": true,
+      "slug": "atreides-provisioning-factor",
+      "type": "trader",
+      "visibility": "public"
+    },
     "SoA_Base_CHOAM": {
       "inCatalog": true,
       "name": "CHOAM industrial factor",
@@ -1752,6 +1761,15 @@
       "path": "entities/other/SoA_Base_Enclave.json",
       "searchable": true,
       "slug": "landsraad-concession-exchange",
+      "type": "trader",
+      "visibility": "public"
+    },
+    "SoA_Base_Harkonnen": {
+      "inCatalog": true,
+      "name": "Harkonnen provisioning factor",
+      "path": "entities/other/SoA_Base_Harkonnen.json",
+      "searchable": true,
+      "slug": "harkonnen-provisioning-factor",
       "type": "trader",
       "visibility": "public"
     },
@@ -1781,6 +1799,42 @@
       "slug": "smuggler-factor",
       "type": "trader",
       "visibility": "public"
+    },
+    "SoA_Bio_Atreides_DockChild": {
+      "inCatalog": false,
+      "name": "SoA_Bio_Atreides_DockChild",
+      "path": "entities/other/SoA_Bio_Atreides_DockChild.json",
+      "searchable": false,
+      "slug": "soa-bio-atreides-dockchild",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Bio_Atreides_HouseGuard": {
+      "inCatalog": false,
+      "name": "SoA_Bio_Atreides_HouseGuard",
+      "path": "entities/other/SoA_Bio_Atreides_HouseGuard.json",
+      "searchable": false,
+      "slug": "soa-bio-atreides-houseguard",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Bio_Atreides_HouseSteward": {
+      "inCatalog": false,
+      "name": "SoA_Bio_Atreides_HouseSteward",
+      "path": "entities/other/SoA_Bio_Atreides_HouseSteward.json",
+      "searchable": false,
+      "slug": "soa-bio-atreides-housesteward",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Bio_Atreides_RetainerChild": {
+      "inCatalog": false,
+      "name": "SoA_Bio_Atreides_RetainerChild",
+      "path": "entities/other/SoA_Bio_Atreides_RetainerChild.json",
+      "searchable": false,
+      "slug": "soa-bio-atreides-retainerchild",
+      "type": "other",
+      "visibility": "technical"
     },
     "SoA_Bio_Fremen_CaveChild30": {
       "inCatalog": false,
@@ -1833,6 +1887,42 @@
       "path": "entities/other/SoA_Bio_Fremen_TribeChild40.json",
       "searchable": false,
       "slug": "soa-bio-fremen-tribechild40",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Bio_Harkonnen_ClerkChild": {
+      "inCatalog": false,
+      "name": "SoA_Bio_Harkonnen_ClerkChild",
+      "path": "entities/other/SoA_Bio_Harkonnen_ClerkChild.json",
+      "searchable": false,
+      "slug": "soa-bio-harkonnen-clerkchild",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Bio_Harkonnen_FactoryChild": {
+      "inCatalog": false,
+      "name": "SoA_Bio_Harkonnen_FactoryChild",
+      "path": "entities/other/SoA_Bio_Harkonnen_FactoryChild.json",
+      "searchable": false,
+      "slug": "soa-bio-harkonnen-factorychild",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Bio_Harkonnen_HouseGuard": {
+      "inCatalog": false,
+      "name": "SoA_Bio_Harkonnen_HouseGuard",
+      "path": "entities/other/SoA_Bio_Harkonnen_HouseGuard.json",
+      "searchable": false,
+      "slug": "soa-bio-harkonnen-houseguard",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Bio_Harkonnen_HouseSteward": {
+      "inCatalog": false,
+      "name": "SoA_Bio_Harkonnen_HouseSteward",
+      "path": "entities/other/SoA_Bio_Harkonnen_HouseSteward.json",
+      "searchable": false,
+      "slug": "soa-bio-harkonnen-housesteward",
       "type": "other",
       "visibility": "technical"
     },
@@ -2259,6 +2349,15 @@
       "type": "other",
       "visibility": "technical"
     },
+    "SoA_Caravan_Atreides": {
+      "inCatalog": true,
+      "name": "Atreides provisioning factor",
+      "path": "entities/other/SoA_Caravan_Atreides.json",
+      "searchable": true,
+      "slug": "atreides-provisioning-factor-soa-caravan-atreides",
+      "type": "trader",
+      "visibility": "public"
+    },
     "SoA_Caravan_CHOAM": {
       "inCatalog": true,
       "name": "CHOAM industrial factor",
@@ -2274,6 +2373,15 @@
       "path": "entities/other/SoA_Caravan_Enclave.json",
       "searchable": true,
       "slug": "landsraad-concession-exchange-soa-caravan-enclave",
+      "type": "trader",
+      "visibility": "public"
+    },
+    "SoA_Caravan_Harkonnen": {
+      "inCatalog": true,
+      "name": "Harkonnen provisioning factor",
+      "path": "entities/other/SoA_Caravan_Harkonnen.json",
+      "searchable": true,
+      "slug": "harkonnen-provisioning-factor-soa-caravan-harkonnen",
       "type": "trader",
       "visibility": "public"
     },
@@ -3882,10 +3990,10 @@
     "SoA_Ornithopter": {
       "inCatalog": true,
       "name": "ornithopter",
-      "path": "entities/buildings/SoA_Ornithopter.json",
+      "path": "entities/vehicles/SoA_Ornithopter.json",
       "searchable": true,
       "slug": "ornithopter",
-      "type": "building",
+      "type": "vehicle",
       "visibility": "public"
     },
     "SoA_OrnithopterFlight": {
@@ -4281,6 +4389,15 @@
       "path": "entities/other/SoA_RefuelFlamethrower.json",
       "searchable": false,
       "slug": "refuel-flamethrowers",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_RepairOrnithopter": {
+      "inCatalog": false,
+      "name": "SoA_RepairOrnithopter",
+      "path": "entities/other/SoA_RepairOrnithopter.json",
+      "searchable": false,
+      "slug": "soa-repairornithopter",
       "type": "other",
       "visibility": "technical"
     },
@@ -4896,6 +5013,15 @@
       "type": "other",
       "visibility": "technical"
     },
+    "SoA_Vehicles": {
+      "inCatalog": false,
+      "name": "Vehicles",
+      "path": "entities/other/SoA_Vehicles.json",
+      "searchable": false,
+      "slug": "vehicles",
+      "type": "other",
+      "visibility": "technical"
+    },
     "SoA_VentReclamation": {
       "inCatalog": true,
       "name": "deep-vent reclamation",
@@ -5428,5 +5554,5 @@
       "slug": "water"
     }
   },
-  "schemaVersion": "1.1.0"
+  "schemaVersion": "1.2.0"
 }

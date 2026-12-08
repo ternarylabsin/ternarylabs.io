@@ -68,7 +68,7 @@
       "SoA_Plant_FremenWheat"
     ]
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "ingestion": {
       "foodType": "VegetableOrFruit"

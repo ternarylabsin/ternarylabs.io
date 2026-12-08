@@ -10,7 +10,7 @@
     "playerCraftable": null,
     "tradeable": null
   },
-  "description": "Harkonnen soldiers and officers enforce their holdings in dark segmented plate. Civilian personnel and factors wear the House’s ribbed duty clothing and severe mantles. Black banners, industrial dining furniture and paneled floors distinguish their compounds.\n\nThe House begins hostile to the player and opposed to Atreides. New worlds include its settlements. Existing worlds can add missing Great Houses from Sands of Arrakis mod settings, preserving established factions and defeated Houses. Further House-specific campaigns belong to later expansions.",
+  "description": "Harkonnen soldiers and officers enforce their holdings in dark segmented plate. Civilian personnel and factors wear the House’s ribbed duty clothing and severe mantles. Black banners, industrial dining furniture and paneled floors distinguish their compounds.\n\nThe House begins hostile to the player and opposed to Atreides. New worlds include its settlements. Existing worlds can add missing Great Houses from Sands of Arrakis mod settings, preserving established factions and defeated Houses. Further House-specific campaigns belong to later expansions.\n\nHouse pawns draw from their own childhood and adult biographies. Soldiers and officers favor combat skills; factors favor Social, and civilians favor Crafting. House caravan and settlement traders stock their own uniforms, armor, helmets and mantles alongside shared supplies.\n\nDuty uniforms replace the skin-layer stillsuit and do not reclaim water. Field armor can be worn over a stillsuit; court mantles occupy the same outer layer as armor. House affiliation does not exempt a pawn from Arrakis water needs.",
   "display": {
     "featuredStats": [],
     "preferredAsset": null,
@@ -42,7 +42,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "faction": {
       "allowedCultures": [

@@ -61,7 +61,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "acquisition": {
       "body": "Keep enough currency or trade cargo for both the stone and the colony's essential provisions. The imported blocks still need to be hauled to a work area before an artisan can use them."

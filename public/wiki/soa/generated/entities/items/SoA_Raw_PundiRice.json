@@ -70,7 +70,7 @@
       "SoA_Plant_PundiRice"
     ]
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "ingestion": {
       "foodType": "Seed"

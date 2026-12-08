@@ -19,8 +19,21 @@ assert.equal(data.formatStatValue({ value: 1.25, unit: 'multiplier' }, 'CaravanR
 assert.equal(data.formatStatValue({ value: 250, unit: 'W' }, 'PowerConsumption'), '250 W')
 assert.equal(data.formatStatValue({ value: 0.00002, unit: 'percent' }), '0.002%')
 
+// The stable ornithopter route must resolve to a public vehicle after migration.
+const bundleIndex = JSON.parse(readFileSync(new URL('../public/wiki/soa/generated/index.json', import.meta.url), 'utf8'))
+const vehicleEntry = bundleIndex.entities.SoA_Ornithopter
+assert.equal(vehicleEntry.type, 'vehicle')
+assert.equal(vehicleEntry.path, 'entities/vehicles/SoA_Ornithopter.json')
+const vehicle = JSON.parse(readFileSync(new URL('../public/wiki/soa/generated/' + vehicleEntry.path, import.meta.url), 'utf8'))
+assert.equal(vehicle.availability.playerBuildable, true)
+assert.match(vehicle.description, /Reposition vehicle/)
+const catalog = JSON.parse(readFileSync(new URL('../public/wiki/soa/generated/catalog.json', import.meta.url), 'utf8'))
+const placements = catalog.categories.flatMap(category => category.entities.filter(entity => entity.id === vehicle.id).map(() => category.entityType))
+assert.deepEqual(placements, ['vehicle'])
+
 const index = {
   entities: {
+    SoA_Ornithopter: vehicleEntry,
     technical: { slug: 'sample', visibility: 'technical', path: 'entities/technical.json' },
     sample: { slug: 'sample', visibility: 'public', path: 'entities/sample.json' },
   },
@@ -41,7 +54,7 @@ assert.equal(calls.get('/wiki/soa/generated/index.json'), 1)
 assert.equal(await data.loadIndex(), index)
 await data.loadIndex()
 assert.equal(calls.get('/wiki/soa/generated/index.json'), 2)
-for (const load of [data.loadManifest, () => data.loadEntityBySlug('sample'), () => data.loadMechanicBySlug('water')]) {
+for (const load of [data.loadManifest, () => data.loadEntityBySlug('sample'), () => data.loadEntityBySlug(vehicleEntry.slug), () => data.loadMechanicBySlug('water')]) {
   await assert.rejects(load(), /503/)
   const value = await load()
   assert.equal(await load(), value)

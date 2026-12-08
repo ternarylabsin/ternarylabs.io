@@ -21,6 +21,7 @@ export const CATEGORY_ORDER: WikiEntityType[] = [
   'weapon',
   'item',
   'building',
+  'vehicle',
   'plant',
   'animal',
   'pawn',
@@ -47,6 +48,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
   weapon: 'Weapons',
   item: 'Items',
   building: 'Buildings',
+  vehicle: 'Vehicles',
   plant: 'Plants',
   animal: 'Animals',
   pawn: 'People',
@@ -69,6 +71,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
 }
 
 export const CATEGORY_DESCRIPTIONS: Record<string, string> = {
+  vehicle: 'Reusable surface aircraft carry people and equipment between landing sites. Plan clear pads, a conscious pilot, fuel and repairs before departure.',
   apparel: 'Desert clothing conserves water, while armor protects against weapons. Compare coverage, weight and the equipment that can be worn together.',
   weapon: 'From Fremen blades to Imperial beams, each weapon changes how a fight is approached. Active shields make speed, skill and firing lines matter.',
   item: 'Food, water, spice and workshop supplies keep the settlement working. Learn where goods come from and which stores are consumed by daily life.',

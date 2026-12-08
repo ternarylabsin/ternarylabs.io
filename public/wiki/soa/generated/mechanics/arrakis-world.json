@@ -48,7 +48,7 @@
     "SoA_PlayerFremen",
     "SoA_Scenario_FremenSietch"
   ],
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": [
     {
       "body": "From the shelter of a sietch, the desert looks like opportunity. There is spice beyond the ridge, room for collectors under the open sky and another settlement somewhere across the sand. The journey between them is where water, equipment and the Maker begin to decide what the colony can afford.\n\nFremen settlers build around the stone. An Imperial expedition brings a grounded transport and a different body of knowledge. Both must turn finite stores into a living settlement, and both discover that a profitable harvest means little if the people who gathered it cannot return.",
@@ -116,7 +116,7 @@
       "title": "Beyond the colonyâ€™s doors"
     },
     {
-      "body": "Atreides and Harkonnen holdings now join the existing factions. Their uniforms, armor, helmets and court mantles can be tailored by a colony; banners, chairs, tables and floor panels carry each House’s interior style. In existing saves, add missing Great Houses through Sands of Arrakis mod settings.\n\nA researched ornithopter carries a conscious colonist pilot, passengers and equipment across the surface. It needs chemfuel and a clear landing pad, and remains intact for the next journey. Core and Harmony are sufficient; Odyssey is not required. Flight combat and orbital travel remain outside this Core release.",
+      "body": "Atreides and Harkonnen holdings now join the existing factions. Their uniforms, armor, helmets and court mantles can be tailored by a colony; banners, chairs, tables and floor panels carry each House’s interior style. In existing saves, add missing Great Houses through Sands of Arrakis mod settings.\n\nA researched ornithopter transport vehicle carries a conscious colonist pilot, passengers and equipment across the surface. Build it under Architect > Vehicles. It needs chemfuel and a clear landing pad, and remains intact for the next journey. Reposition vehicle makes a piloted flight to another pad on the same map for 8 chemfuel. Constructors with Construction 8 service damaged aircraft. Core and Harmony are sufficient; Odyssey is not required. Flight combat and orbital travel remain outside this Core release.",
       "id": "great-houses-flight",
       "title": "Hawks, black banners and blade wings"
     }

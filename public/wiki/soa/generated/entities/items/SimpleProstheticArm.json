@@ -61,7 +61,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "installation": {
       "body": "Installation requires Medicine 4, two eligible medicine items and the prosthetic itself. Keep the part with the medical supplies before scheduling surgery. Imported House precision arms remain a separate, more advanced replacement."

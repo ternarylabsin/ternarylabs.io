@@ -230,7 +230,7 @@
     "playerCraftable": true,
     "tradeable": true
   },
-  "description": "Segmented House field plate worn over a duty uniform. It trades movement speed for protection. Charcoal ribs and severe industrial panels identify Harkonnen service.",
+  "description": "Field armor occupies the outer shell layer. It fits over an existing stillsuit or the House duty uniform and can be worn with a Holtzman belt. A court mantle uses the same layer, so choose one outer garment.\n\nCraft this piece at a native tailoring bench after its listed research, or buy it from Harkonnen caravan and settlement traders when relations permit trade.",
   "display": {
     "featuredStats": [
       "Mass",
@@ -292,7 +292,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "apparel": {
       "bodyPartGroups": [

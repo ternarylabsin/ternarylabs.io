@@ -47,7 +47,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "starterStories": {
       "body": "The selected backgrounds include garrison street children, household observers and quartermasters’ children, with adult histories such as garrison enforcers, House clerks and Imperial assault veterans. These stories give newly generated supported roles an Arrakis context while retaining their underlying skill effects.\n\nThe pool applies to specified roles rather than every person of the culture. Existing saved biographies remain as they were."

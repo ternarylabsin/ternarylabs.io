@@ -5,6 +5,7 @@ export type WikiEntityType =
   | 'weapon'
   | 'apparel'
   | 'building'
+  | 'vehicle'
   | 'plant'
   | 'animal'
   | 'pawn'

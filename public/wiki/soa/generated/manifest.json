@@ -1,21 +1,21 @@
 {
   "counts": {
-    "catalogEntities": 422,
-    "entities": 595,
+    "catalogEntities": 426,
+    "entities": 609,
     "hiddenEntities": 0,
     "mechanics": 10,
-    "publicEntities": 422,
-    "technicalEntities": 173
+    "publicEntities": 426,
+    "technicalEntities": 183
   },
   "frozen": true,
-  "generatedAtUtc": "2026-12-08T05:10:40Z",
+  "generatedAtUtc": "2026-12-08T12:55:39Z",
   "generator": {
     "name": "SoA Wiki Extractor",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "repository": {
     "branch": "main",
-    "commit": "c1cb8c051a955a4a793e5091488f40a642bf5a8d",
+    "commit": "10b05ec88e3348014b5cd4510dfcd7069a6cf905",
     "name": "justinternarylabs/SandsOfArrakis"
   },
   "rimworld": {
@@ -30,10 +30,10 @@
       "1.7"
     ]
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sourceInputs": {
-    "files": 2065,
+    "files": 2075,
     "note": "Digest of actual mod and wiki inputs; repository.commit is the base revision, not proof of a clean working tree.",
-    "sha256": "7670b244180e88a29f646e1f4a351e0bf9fd3be07a9fdd543473ffefd757e7d1"
+    "sha256": "7f60122c075532b2db431b5ce239e1b7860ca1385036226e1ef8d29063e30f6f"
   }
 }

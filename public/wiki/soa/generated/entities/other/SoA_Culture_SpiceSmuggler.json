@@ -47,7 +47,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "starterStories": {
       "body": "The selected backgrounds include workhouse survivors, abandoned-outpost children and caravan adoptees, with adult histories such as covert workshop builders, contraband escorts and freight brokers. These stories give newly generated supported roles an Arrakis context while retaining their underlying skill effects.\n\nThe pool applies to specified roles rather than every person of the culture. Existing saved biographies remain as they were."

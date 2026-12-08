@@ -61,7 +61,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "installation": {
       "body": "Installation requires Medicine 4, two eligible medicine items and the prosthetic itself. Allow recovery time before assigning exposed hauling or long journeys. Imported House precision legs follow their separate supply route."

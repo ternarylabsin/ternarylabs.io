@@ -884,7 +884,23 @@
       "nav": true
     },
     {
-      "count": 158,
+      "count": 1,
+      "entities": [
+        {
+          "id": "SoA_Ornithopter",
+          "name": "ornithopter",
+          "path": "entities/vehicles/SoA_Ornithopter.json",
+          "slug": "ornithopter",
+          "subtype": "transport"
+        }
+      ],
+      "entityType": "vehicle",
+      "id": "vehicles",
+      "label": "Vehicles",
+      "nav": true
+    },
+    {
+      "count": 157,
       "entities": [
         {
           "id": "AncientAirConditioner",
@@ -1437,13 +1453,6 @@
           "name": "offworld cargo marker",
           "path": "entities/buildings/OrbitalTradeBeacon.json",
           "slug": "offworld-cargo-marker",
-          "subtype": null
-        },
-        {
-          "id": "SoA_Ornithopter",
-          "name": "ornithopter",
-          "path": "entities/buildings/SoA_Ornithopter.json",
-          "slug": "ornithopter",
           "subtype": null
         },
         {
@@ -2970,7 +2979,7 @@
       "nav": false
     },
     {
-      "count": 11,
+      "count": 15,
       "entities": [
         {
           "id": "SoA_Caravan_LocalExchange",
@@ -2987,6 +2996,20 @@
           "subtype": null
         },
         {
+          "id": "SoA_Caravan_Atreides",
+          "name": "Atreides provisioning factor",
+          "path": "entities/other/SoA_Caravan_Atreides.json",
+          "slug": "atreides-provisioning-factor-soa-caravan-atreides",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Base_Atreides",
+          "name": "Atreides provisioning factor",
+          "path": "entities/other/SoA_Base_Atreides.json",
+          "slug": "atreides-provisioning-factor",
+          "subtype": null
+        },
+        {
           "id": "SoA_Caravan_CHOAM",
           "name": "CHOAM industrial factor",
           "path": "entities/other/SoA_Caravan_CHOAM.json",
@@ -2998,6 +3021,20 @@
           "name": "CHOAM industrial factor",
           "path": "entities/other/SoA_Base_CHOAM.json",
           "slug": "choam-industrial-factor",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Caravan_Harkonnen",
+          "name": "Harkonnen provisioning factor",
+          "path": "entities/other/SoA_Caravan_Harkonnen.json",
+          "slug": "harkonnen-provisioning-factor-soa-caravan-harkonnen",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Base_Harkonnen",
+          "name": "Harkonnen provisioning factor",
+          "path": "entities/other/SoA_Base_Harkonnen.json",
+          "slug": "harkonnen-provisioning-factor",
           "subtype": null
         },
         {
@@ -3224,5 +3261,5 @@
     }
   ],
   "note": "Public catalog for website search and navigation. Technical records stay in index.json.",
-  "schemaVersion": "1.1.0"
+  "schemaVersion": "1.2.0"
 }

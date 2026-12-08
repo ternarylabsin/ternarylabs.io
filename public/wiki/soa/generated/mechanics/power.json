@@ -43,7 +43,7 @@
     "SoA_SunCells",
     "SoA_VentReclamation"
   ],
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": [
     {
       "body": "A glowglobe burning through the evening means someone gathered current earlier. So does a powered stove finishing the last meal of the shift. A dependable grid lets the sietch reserve scarce fuel for emergencies, provided its collectors and stores can carry essential work through darkness and poor wind.\n\nAir can give the settlement water or electricity through different machines. The windtrap gathers moisture; the sand turbine supplies current. Neither replaces the other.",

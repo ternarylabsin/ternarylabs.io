@@ -2,7 +2,7 @@
   "assets": {
     "primary": {
       "height": 581,
-      "kind": "buildingSprite",
+      "kind": "itemIcon",
       "repoPath": "Textures/Things/SoA/PartOne/Ornithopter/Body.png",
       "width": 223
     },
@@ -23,9 +23,9 @@
     "naturallySpawning": null,
     "playerBuildable": true,
     "playerCraftable": null,
-    "tradeable": null
+    "tradeable": false
   },
-  "description": "Beyond the sietch, an ornithopter can turn a long trek into a short flight. Its hinged blades unfold beside the cockpit and beat in coordinated opposing pairs. Four landing feet fold inward beneath the fuselage after lift-off and extend before touchdown. The craft accelerates beyond the map edge before world travel, then approaches and settles onto its destination pad. Startup, takeoff and close-pass recordings accompany the sequence; normal game speed gives the intended timing. The craft returns intact for refueling and repair.\n\nResearch ornithopter transport in the Great Houses tab, after desert logistics and microelectronics. Load through the aircraft’s native transporter controls. Eight seats include a conscious colonist pilot, and people plus equipment share 600 kg of capacity. The tank holds 200 chemfuel; each flight costs 8 plus 1.5 times the tile distance, up to 120 tiles. Carry return fuel.\n\nKeep a 13 by 9 cell pad clear of roofs and obstacles. Choose your colony or an unoccupied surface tile, then a clear landing cell when a map already exists. New landing sites are temporary maps. The craft searches for another clear cell if a selected pad is blocked, and returns to the origin if no safe landing is available. Occupied NPC locations, oceans and other planetary layers are unavailable.\n\nRequires Core and Harmony only. There is no flight combat, orbital travel or Odyssey dependency. The Imperial scenario’s grounded transport is a different building.",
+  "description": "Beyond the sietch, an ornithopter can turn a long trek into a short flight. Its hinged blades unfold beside the cockpit and beat in coordinated opposing pairs. Four landing feet fold inward beneath the fuselage after lift-off and extend before touchdown. The craft accelerates beyond the map edge before world travel, then approaches and settles onto its destination pad. Startup, takeoff and close-pass recordings accompany the sequence; normal game speed gives the intended timing. The craft returns intact for refueling and repair.\n\nResearch ornithopter transport in the Great Houses tab, after desert logistics and microelectronics. Assemble the vehicle from Architect > Vehicles with Construction 8. It costs 800 steel, 120 plasteel, 18 components and 4 advanced components. Load through the aircraft’s native transporter controls. Eight seats include a conscious colonist pilot, and people plus equipment share 600 kg of capacity. The tank holds 200 chemfuel; each world flight costs 8 plus 1.5 times the tile distance, up to 120 tiles. Carry return fuel.\n\nKeep a 13 by 9 cell pad clear of roofs and obstacles. Choose your colony or an unoccupied surface tile, then a clear landing cell when a map already exists. New landing sites are temporary maps. The craft searches for another clear cell if a selected pad is blocked, and returns to the origin if no safe landing is available. Occupied NPC locations, oceans and other planetary layers are unavailable.\n\nRequires Core and Harmony only. There is no flight combat, orbital travel or Odyssey dependency. The Imperial scenario’s grounded transport is a different building.\n\nFor a short move within the current map, load a conscious colonist pilot and choose Reposition vehicle, then a visible, clear landing cell. Local flight costs 8 chemfuel and uses the same takeoff and landing sequence. Passengers and cargo unload after touchdown. If the destination becomes blocked during departure, the vehicle returns to its original pad.\n\nConstructors with Construction 8 service a damaged parked vehicle. Ordinary hauling, storage and deconstruction do not move the aircraft; use local flight. Existing ornithopters keep their identity, fuel and contents when loaded from older saves.",
   "display": {
     "featuredStats": [
       "MaxHitPoints",
@@ -35,10 +35,10 @@
     ],
     "preferredAsset": "primary",
     "preferredUnits": {
+      "DeteriorationRate": "hpPerDay",
       "Flammability": "percent",
       "Mass": "kg",
       "MaxHitPoints": "hp",
-      "SellPriceFactor": "percent",
       "WorkToBuild": "work"
     },
     "searchable": true,
@@ -54,7 +54,7 @@
   "id": "SoA_Ornithopter",
   "name": "ornithopter",
   "notes": [
-    "Inherits from parent Def 'BuildingBase'."
+    "Inherits from parent Def 'SoA_VehicleBase'."
   ],
   "relationships": {
     "builds": [],
@@ -70,7 +70,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "construction": {
       "costList": {
@@ -81,7 +81,7 @@
       },
       "costStuffCount": null,
       "defaultStuff": null,
-      "designationCategory": "Misc",
+      "designationCategory": "SoA_Vehicles",
       "researchPrerequisites": [
         "SoA_OrnithopterTransport"
       ],
@@ -114,6 +114,10 @@
       "Beauty": {
         "source": "SoA_Ornithopter",
         "value": 12
+      },
+      "DeteriorationRate": {
+        "source": "SoA_Ornithopter",
+        "value": 0
       },
       "Flammability": {
         "source": "SoA_Ornithopter",
@@ -148,6 +152,14 @@
         },
         "value": 12
       },
+      "DeteriorationRate": {
+        "source": {
+          "def": "SoA_Ornithopter",
+          "type": "SoADef"
+        },
+        "unit": "hpPerDay",
+        "value": 0
+      },
       "Flammability": {
         "source": {
           "def": "SoA_Ornithopter",
@@ -171,14 +183,6 @@
         },
         "unit": "hp",
         "value": 1800
-      },
-      "SellPriceFactor": {
-        "source": {
-          "parent": "BuildingBase",
-          "type": "SoAParent"
-        },
-        "unit": "percent",
-        "value": 0.7
       },
       "WorkToBuild": {
         "source": {
@@ -211,9 +215,9 @@
       }
     }
   },
-  "subtype": null,
-  "summary": "A reusable eight-seat blade-wing aircraft carrying people and equipment between surface landing sites.",
-  "type": "building",
+  "subtype": "transport",
+  "summary": "A reusable transport vehicle with eight seats, 600 kg shared capacity and local repositioning.",
+  "type": "vehicle",
   "visibility": {
     "wiki": "public"
   },

@@ -10,7 +10,7 @@
     "playerCraftable": null,
     "tradeable": null
   },
-  "description": "Atreides holdings stand beside the existing Fremen, Imperial and commercial factions. Soldiers and officers wear field armor over duty uniforms; civilians and factors use court mantles. Their compounds use House banners, dining furniture and floor panels.\n\nThe House begins neutral to the player and opposed to Harkonnen. New worlds include its settlements. Existing worlds can add missing Great Houses from Sands of Arrakis mod settings; existing factions and defeated Houses remain unchanged. House campaign systems will expand in later mods.",
+  "description": "Atreides holdings stand beside the existing Fremen, Imperial and commercial factions. Soldiers and officers wear field armor over duty uniforms; civilians and factors use court mantles. Their compounds use House banners, dining furniture and floor panels.\n\nThe House begins neutral to the player and opposed to Harkonnen. New worlds include its settlements. Existing worlds can add missing Great Houses from Sands of Arrakis mod settings; existing factions and defeated Houses remain unchanged. House campaign systems will expand in later mods.\n\nHouse pawns draw from their own childhood and adult biographies. Soldiers and officers favor combat skills; factors favor Social, and civilians favor Crafting. House caravan and settlement traders stock their own uniforms, armor, helmets and mantles alongside shared supplies.\n\nDuty uniforms replace the skin-layer stillsuit and do not reclaim water. Field armor can be worn over a stillsuit; court mantles occupy the same outer layer as armor. House affiliation does not exempt a pawn from Arrakis water needs.",
   "display": {
     "featuredStats": [],
     "preferredAsset": null,
@@ -42,7 +42,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "faction": {
       "allowedCultures": [

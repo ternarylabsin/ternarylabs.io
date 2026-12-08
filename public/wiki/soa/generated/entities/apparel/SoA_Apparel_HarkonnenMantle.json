@@ -230,7 +230,7 @@
     "playerCraftable": true,
     "tradeable": true
   },
-  "description": "Formal House clothing for civilian administrators, officers and guests. Its cut and insignia distinguish the wearer at court. Charcoal ribs and severe industrial panels identify Harkonnen service.",
+  "description": "A court mantle occupies the outer shell layer and can be worn over the duty uniform. It competes with field armor for that layer; it is court clothing rather than a replacement for desert water reclamation.\n\nCraft this piece at a native tailoring bench after its listed research, or buy it from Harkonnen caravan and settlement traders when relations permit trade.",
   "display": {
     "featuredStats": [
       "Mass",
@@ -290,7 +290,7 @@
     "spawnsIn": [],
     "usedBy": []
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "apparel": {
       "bodyPartGroups": [

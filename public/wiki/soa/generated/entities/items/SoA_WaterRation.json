@@ -83,7 +83,7 @@
       "SoA_Plant_DewBladder"
     ]
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "fieldUse": {
       "body": "Caravans draw from carried water, and work parties need access to supplies on the map. Food, tea and an empty container do not replace a drinking ration."

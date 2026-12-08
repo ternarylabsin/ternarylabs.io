@@ -47,7 +47,7 @@
     "SoA_SpiceField",
     "SoA_SpiceProspecting"
   ],
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": [
     {
       "body": "Spice connects an isolated sietch to the wider Imperium. A consignment can buy water, medicine or precision parts that local workshops cannot yet supply. Refining also produces measured melange doses for personal use.\n\nThe deposit lies where the desert puts it. Reaching it, working it and carrying the harvest home all compete with the colony’s need for shelter and water.",

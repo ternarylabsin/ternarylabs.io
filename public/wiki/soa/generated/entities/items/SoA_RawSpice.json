@@ -75,7 +75,7 @@
       "SoA_SpiceField"
     ]
   },
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "sections": {
     "economy": {
       "body": "Ordinary delivery contracts exchange sixty raw spice for Solari, while institutional consignments buy specified supplies such as water, steel or components. Keep the cargo required by an active contract available until delivery."
