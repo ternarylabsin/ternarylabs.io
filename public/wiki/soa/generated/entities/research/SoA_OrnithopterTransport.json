@@ -1,0 +1,98 @@
+{
+  "assets": {
+    "primary": null,
+    "variantGroups": {},
+    "variants": []
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": null,
+    "playerCraftable": null,
+    "tradeable": null
+  },
+  "description": "Articulated blade wings, surface navigation and field servicing for a reusable eight-seat aircraft. Requires a clear landing area, a pilot and chemfuel.",
+  "display": {
+    "featuredStats": [
+      "baseCost"
+    ],
+    "preferredAsset": null,
+    "preferredUnits": {},
+    "searchable": true,
+    "sectionOrder": [
+      "research"
+    ],
+    "sectionTitles": {
+      "research": "Research"
+    }
+  },
+  "id": "SoA_OrnithopterTransport",
+  "name": "ornithopter transport",
+  "notes": [],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [
+      "SoA_Ornithopter"
+    ],
+    "relatedMechanics": [],
+    "research": [
+      "MicroelectronicsBasics",
+      "SoA_DesertLogistics"
+    ],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.1.0",
+  "sections": {
+    "research": {
+      "baseCost": 3000,
+      "prerequisites": [
+        "MicroelectronicsBasics",
+        "SoA_DesertLogistics"
+      ],
+      "researchViewX": 1,
+      "researchViewY": 0,
+      "techLevel": "Industrial"
+    }
+  },
+  "slug": "ornithopter-transport",
+  "source": {
+    "code": [],
+    "defs": [
+      {
+        "defName": "SoA_OrnithopterTransport",
+        "kind": "ResearchProjectDef",
+        "path": "Defs/ThingDefs_Buildings/Ornithopter.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {
+      "baseCost": {
+        "source": "SoA_OrnithopterTransport",
+        "value": 3000
+      }
+    },
+    "resolved": {
+      "baseCost": {
+        "source": {
+          "def": "SoA_OrnithopterTransport",
+          "type": "SoADef"
+        },
+        "value": 3000
+      }
+    }
+  },
+  "subtype": null,
+  "summary": "",
+  "type": "research",
+  "visibility": {
+    "wiki": "public"
+  },
+  "warnings": []
+}

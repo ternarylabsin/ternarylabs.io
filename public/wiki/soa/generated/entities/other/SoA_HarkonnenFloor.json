@@ -1,0 +1,127 @@
+{
+  "assets": {
+    "primary": null,
+    "variantGroups": {},
+    "variants": []
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": true,
+    "playerCraftable": null,
+    "tradeable": null
+  },
+  "description": "Decorative House flooring. Flooring over sand does not make the underlying ground safe from Makers.",
+  "display": {
+    "featuredStats": [],
+    "preferredAsset": null,
+    "preferredUnits": {
+      "WorkToBuild": "work"
+    },
+    "searchable": true,
+    "sectionOrder": [
+      "baseStats",
+      "creation",
+      "construction"
+    ],
+    "sectionTitles": {
+      "baseStats": "Base stats",
+      "construction": "Construction",
+      "creation": "Creation"
+    }
+  },
+  "id": "SoA_HarkonnenFloor",
+  "name": "Harkonnen floor panels",
+  "notes": [
+    "Inherits from parent Def 'FloorBase'."
+  ],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [],
+    "relatedMechanics": [],
+    "research": [],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.1.0",
+  "sections": {
+    "construction": {
+      "designationCategory": "Floors",
+      "researchPrerequisites": [],
+      "size": null
+    },
+    "creation": {
+      "costList": {
+        "Steel": 4
+      },
+      "costStuffCount": null,
+      "defaultStuff": null,
+      "stuffCategories": [],
+      "workToBuild": 900,
+      "workToMake": null
+    }
+  },
+  "slug": "harkonnen-floor-panels",
+  "source": {
+    "code": [],
+    "defs": [
+      {
+        "defName": "SoA_HarkonnenFloor",
+        "kind": "TerrainDef",
+        "path": "Defs/ThingDefs_Buildings/PartOneHouses.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {
+      "Beauty": {
+        "source": "SoA_HarkonnenFloor",
+        "value": 2
+      },
+      "Cleanliness": {
+        "source": "SoA_HarkonnenFloor",
+        "value": 0
+      },
+      "WorkToBuild": {
+        "source": "SoA_HarkonnenFloor",
+        "value": 900
+      }
+    },
+    "resolved": {
+      "Beauty": {
+        "source": {
+          "def": "SoA_HarkonnenFloor",
+          "type": "SoADef"
+        },
+        "value": 2
+      },
+      "Cleanliness": {
+        "source": {
+          "def": "SoA_HarkonnenFloor",
+          "type": "SoADef"
+        },
+        "value": 0
+      },
+      "WorkToBuild": {
+        "source": {
+          "def": "SoA_HarkonnenFloor",
+          "type": "SoADef"
+        },
+        "unit": "work",
+        "value": 900
+      }
+    }
+  },
+  "subtype": null,
+  "summary": "",
+  "type": "terrain",
+  "visibility": {
+    "wiki": "public"
+  },
+  "warnings": []
+}

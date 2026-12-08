@@ -31,8 +31,36 @@
       "nav": true
     },
     {
-      "count": 30,
+      "count": 38,
       "entities": [
+        {
+          "id": "SoA_Apparel_AtreidesMantle",
+          "name": "Atreides court mantle",
+          "path": "entities/apparel/SoA_Apparel_AtreidesMantle.json",
+          "slug": "atreides-court-mantle",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Apparel_AtreidesUniform",
+          "name": "Atreides duty uniform",
+          "path": "entities/apparel/SoA_Apparel_AtreidesUniform.json",
+          "slug": "atreides-duty-uniform",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Apparel_AtreidesArmor",
+          "name": "Atreides field armor",
+          "path": "entities/apparel/SoA_Apparel_AtreidesArmor.json",
+          "slug": "atreides-field-armor",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Apparel_AtreidesHelmet",
+          "name": "Atreides field helmet",
+          "path": "entities/apparel/SoA_Apparel_AtreidesHelmet.json",
+          "slug": "atreides-field-helmet",
+          "subtype": null
+        },
         {
           "id": "SoA_Apparel_CivilianHoltzmanBelt",
           "name": "civilian Holtzman belt",
@@ -73,6 +101,34 @@
           "name": "Fremen reclamation mask",
           "path": "entities/apparel/SoA_Apparel_FremenMask.json",
           "slug": "fremen-reclamation-mask",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Apparel_HarkonnenMantle",
+          "name": "Harkonnen court mantle",
+          "path": "entities/apparel/SoA_Apparel_HarkonnenMantle.json",
+          "slug": "harkonnen-court-mantle",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Apparel_HarkonnenUniform",
+          "name": "Harkonnen duty uniform",
+          "path": "entities/apparel/SoA_Apparel_HarkonnenUniform.json",
+          "slug": "harkonnen-duty-uniform",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Apparel_HarkonnenArmor",
+          "name": "Harkonnen field armor",
+          "path": "entities/apparel/SoA_Apparel_HarkonnenArmor.json",
+          "slug": "harkonnen-field-armor",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Apparel_HarkonnenHelmet",
+          "name": "Harkonnen field helmet",
+          "path": "entities/apparel/SoA_Apparel_HarkonnenHelmet.json",
+          "slug": "harkonnen-field-helmet",
           "subtype": null
         },
         {
@@ -828,7 +884,7 @@
       "nav": true
     },
     {
-      "count": 151,
+      "count": 158,
       "entities": [
         {
           "id": "AncientAirConditioner",
@@ -1027,6 +1083,27 @@
           "subtype": null
         },
         {
+          "id": "SoA_AtreidesBanner",
+          "name": "Atreides banner",
+          "path": "entities/buildings/SoA_AtreidesBanner.json",
+          "slug": "atreides-banner",
+          "subtype": null
+        },
+        {
+          "id": "SoA_AtreidesChair",
+          "name": "Atreides chair",
+          "path": "entities/buildings/SoA_AtreidesChair.json",
+          "slug": "atreides-chair",
+          "subtype": null
+        },
+        {
+          "id": "SoA_AtreidesTable",
+          "name": "Atreides table",
+          "path": "entities/buildings/SoA_AtreidesTable.json",
+          "slug": "atreides-table",
+          "subtype": null
+        },
+        {
           "id": "Barricade",
           "name": "barricade",
           "path": "entities/buildings/Barricade.json",
@@ -1202,6 +1279,27 @@
           "subtype": null
         },
         {
+          "id": "SoA_HarkonnenBanner",
+          "name": "Harkonnen banner",
+          "path": "entities/buildings/SoA_HarkonnenBanner.json",
+          "slug": "harkonnen-banner",
+          "subtype": null
+        },
+        {
+          "id": "SoA_HarkonnenChair",
+          "name": "Harkonnen chair",
+          "path": "entities/buildings/SoA_HarkonnenChair.json",
+          "slug": "harkonnen-chair",
+          "subtype": null
+        },
+        {
+          "id": "SoA_HarkonnenTable",
+          "name": "Harkonnen table",
+          "path": "entities/buildings/SoA_HarkonnenTable.json",
+          "slug": "harkonnen-table",
+          "subtype": null
+        },
+        {
           "id": "TorchLamp",
           "name": "hooded sietch lamp",
           "path": "entities/buildings/TorchLamp.json",
@@ -1339,6 +1437,13 @@
           "name": "offworld cargo marker",
           "path": "entities/buildings/OrbitalTradeBeacon.json",
           "slug": "offworld-cargo-marker",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Ornithopter",
+          "name": "ornithopter",
+          "path": "entities/buildings/SoA_Ornithopter.json",
+          "slug": "ornithopter",
           "subtype": null
         },
         {
@@ -2031,8 +2136,36 @@
       "nav": true
     },
     {
-      "count": 19,
+      "count": 27,
       "entities": [
+        {
+          "id": "SoA_AtreidesCivilian",
+          "name": "Atreides civilian",
+          "path": "entities/pawns/SoA_AtreidesCivilian.json",
+          "slug": "atreides-civilian",
+          "subtype": null
+        },
+        {
+          "id": "SoA_AtreidesFactor",
+          "name": "Atreides factor",
+          "path": "entities/pawns/SoA_AtreidesFactor.json",
+          "slug": "atreides-factor",
+          "subtype": null
+        },
+        {
+          "id": "SoA_AtreidesOfficer",
+          "name": "Atreides officer",
+          "path": "entities/pawns/SoA_AtreidesOfficer.json",
+          "slug": "atreides-officer",
+          "subtype": null
+        },
+        {
+          "id": "SoA_AtreidesSoldier",
+          "name": "Atreides soldier",
+          "path": "entities/pawns/SoA_AtreidesSoldier.json",
+          "slug": "atreides-soldier",
+          "subtype": null
+        },
         {
           "id": "SoA_TownGuard",
           "name": "basin watch",
@@ -2087,6 +2220,34 @@
           "name": "Fremen scout",
           "path": "entities/pawns/SoA_FremenScout.json",
           "slug": "fremen-scout",
+          "subtype": null
+        },
+        {
+          "id": "SoA_HarkonnenCivilian",
+          "name": "Harkonnen civilian",
+          "path": "entities/pawns/SoA_HarkonnenCivilian.json",
+          "slug": "harkonnen-civilian",
+          "subtype": null
+        },
+        {
+          "id": "SoA_HarkonnenFactor",
+          "name": "Harkonnen factor",
+          "path": "entities/pawns/SoA_HarkonnenFactor.json",
+          "slug": "harkonnen-factor",
+          "subtype": null
+        },
+        {
+          "id": "SoA_HarkonnenOfficer",
+          "name": "Harkonnen officer",
+          "path": "entities/pawns/SoA_HarkonnenOfficer.json",
+          "slug": "harkonnen-officer",
+          "subtype": null
+        },
+        {
+          "id": "SoA_HarkonnenSoldier",
+          "name": "Harkonnen soldier",
+          "path": "entities/pawns/SoA_HarkonnenSoldier.json",
+          "slug": "harkonnen-soldier",
           "subtype": null
         },
         {
@@ -2173,7 +2334,7 @@
       "nav": true
     },
     {
-      "count": 12,
+      "count": 14,
       "entities": [
         {
           "id": "SoA_FreeTown",
@@ -2208,6 +2369,20 @@
           "name": "Fremen trading sietch",
           "path": "entities/factions/SoA_FremenCaravanSietch.json",
           "slug": "fremen-trading-sietch",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Atreides",
+          "name": "House Atreides",
+          "path": "entities/factions/SoA_Atreides.json",
+          "slug": "house-atreides",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Harkonnen",
+          "name": "House Harkonnen",
+          "path": "entities/factions/SoA_Harkonnen.json",
+          "slug": "house-harkonnen-soa-harkonnen",
           "subtype": null
         },
         {
@@ -2266,7 +2441,7 @@
       "nav": true
     },
     {
-      "count": 18,
+      "count": 19,
       "entities": [
         {
           "id": "SoA_ArrakisSurvival",
@@ -2336,6 +2511,13 @@
           "name": "industrial spice processing",
           "path": "entities/research/SoA_IndustrialSpiceExtraction.json",
           "slug": "industrial-spice-processing",
+          "subtype": null
+        },
+        {
+          "id": "SoA_OrnithopterTransport",
+          "name": "ornithopter transport",
+          "path": "entities/research/SoA_OrnithopterTransport.json",
+          "slug": "ornithopter-transport",
           "subtype": null
         },
         {
@@ -2723,7 +2905,7 @@
       "nav": false
     },
     {
-      "count": 6,
+      "count": 8,
       "entities": [
         {
           "id": "SoA_Culture_ArrakisBasin",
@@ -2737,6 +2919,20 @@
           "name": "Fremen",
           "path": "entities/other/SoA_Culture_Fremen.json",
           "slug": "fremen",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Culture_Atreides",
+          "name": "House Atreides",
+          "path": "entities/other/SoA_Culture_Atreides.json",
+          "slug": "house-atreides-soa-culture-atreides",
+          "subtype": null
+        },
+        {
+          "id": "SoA_Culture_Harkonnen",
+          "name": "House Harkonnen",
+          "path": "entities/other/SoA_Culture_Harkonnen.json",
+          "slug": "house-harkonnen",
           "subtype": null
         },
         {
@@ -2860,8 +3056,15 @@
       "nav": false
     },
     {
-      "count": 5,
+      "count": 7,
       "entities": [
+        {
+          "id": "SoA_AtreidesFloor",
+          "name": "Atreides floor panels",
+          "path": "entities/other/SoA_AtreidesFloor.json",
+          "slug": "atreides-floor-panels",
+          "subtype": null
+        },
         {
           "id": "SoA_Terrain_DeepErgSand",
           "name": "deep erg sand",
@@ -2874,6 +3077,13 @@
           "name": "hard sand",
           "path": "entities/other/SoA_Terrain_HardSand.json",
           "slug": "hard-sand",
+          "subtype": null
+        },
+        {
+          "id": "SoA_HarkonnenFloor",
+          "name": "Harkonnen floor panels",
+          "path": "entities/other/SoA_HarkonnenFloor.json",
+          "slug": "harkonnen-floor-panels",
           "subtype": null
         },
         {

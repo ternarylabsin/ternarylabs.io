@@ -69,11 +69,6 @@
     ],
     "patches": [
       {
-        "class": "PatchOperationRemove",
-        "path": "Patches/Patch_CoreProduction.xml",
-        "xpath": "Defs/ThingDef[defName=\"CraftingSpot\"]/recipes/li[text()=\"SmashCorpseMechanoid\"]"
-      },
-      {
         "class": "PatchOperationConditional",
         "path": "Patches/Patch_SoAIndustry.xml",
         "xpath": "Defs/ThingDef[defName=\"CraftingSpot\"]/label"

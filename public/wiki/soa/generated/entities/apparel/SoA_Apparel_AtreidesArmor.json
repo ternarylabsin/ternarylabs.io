@@ -1,0 +1,534 @@
+{
+  "assets": {
+    "primary": {
+      "height": 64,
+      "kind": "itemIcon",
+      "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor.png",
+      "width": 64
+    },
+    "variantGroups": {
+      "bodyType": [
+        "Male",
+        "Female",
+        "Thin",
+        "Fat",
+        "Hulk",
+        "Child"
+      ],
+      "direction": [
+        "east",
+        "north",
+        "south"
+      ],
+      "wornByBodyType": {
+        "Child": {
+          "east": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Child_east.png",
+          "north": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Child_north.png",
+          "south": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Child_south.png",
+          "west": {
+            "source": "east",
+            "transform": "mirrorX"
+          }
+        },
+        "Fat": {
+          "east": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Fat_east.png",
+          "north": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Fat_north.png",
+          "south": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Fat_south.png",
+          "west": {
+            "source": "east",
+            "transform": "mirrorX"
+          }
+        },
+        "Female": {
+          "east": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Female_east.png",
+          "north": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Female_north.png",
+          "south": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Female_south.png",
+          "west": {
+            "source": "east",
+            "transform": "mirrorX"
+          }
+        },
+        "Hulk": {
+          "east": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Hulk_east.png",
+          "north": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Hulk_north.png",
+          "south": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Hulk_south.png",
+          "west": {
+            "source": "east",
+            "transform": "mirrorX"
+          }
+        },
+        "Male": {
+          "east": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Male_east.png",
+          "north": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Male_north.png",
+          "south": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Male_south.png",
+          "west": {
+            "source": "east",
+            "transform": "mirrorX"
+          }
+        },
+        "Thin": {
+          "east": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Thin_east.png",
+          "north": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Thin_north.png",
+          "south": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Thin_south.png",
+          "west": {
+            "source": "east",
+            "transform": "mirrorX"
+          }
+        }
+      }
+    },
+    "variants": [
+      {
+        "bodyType": "Male",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Male_north.png",
+        "variant": "north",
+        "width": 128
+      },
+      {
+        "bodyType": "Male",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Male_south.png",
+        "variant": "south",
+        "width": 128
+      },
+      {
+        "bodyType": "Male",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Male_east.png",
+        "variant": "east",
+        "width": 128
+      },
+      {
+        "bodyType": "Female",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Female_north.png",
+        "variant": "north",
+        "width": 128
+      },
+      {
+        "bodyType": "Female",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Female_south.png",
+        "variant": "south",
+        "width": 128
+      },
+      {
+        "bodyType": "Female",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Female_east.png",
+        "variant": "east",
+        "width": 128
+      },
+      {
+        "bodyType": "Thin",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Thin_north.png",
+        "variant": "north",
+        "width": 128
+      },
+      {
+        "bodyType": "Thin",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Thin_south.png",
+        "variant": "south",
+        "width": 128
+      },
+      {
+        "bodyType": "Thin",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Thin_east.png",
+        "variant": "east",
+        "width": 128
+      },
+      {
+        "bodyType": "Fat",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Fat_north.png",
+        "variant": "north",
+        "width": 128
+      },
+      {
+        "bodyType": "Fat",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Fat_south.png",
+        "variant": "south",
+        "width": 128
+      },
+      {
+        "bodyType": "Fat",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Fat_east.png",
+        "variant": "east",
+        "width": 128
+      },
+      {
+        "bodyType": "Hulk",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Hulk_north.png",
+        "variant": "north",
+        "width": 128
+      },
+      {
+        "bodyType": "Hulk",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Hulk_south.png",
+        "variant": "south",
+        "width": 128
+      },
+      {
+        "bodyType": "Hulk",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Hulk_east.png",
+        "variant": "east",
+        "width": 128
+      },
+      {
+        "bodyType": "Child",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Child_north.png",
+        "variant": "north",
+        "width": 128
+      },
+      {
+        "bodyType": "Child",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Child_south.png",
+        "variant": "south",
+        "width": 128
+      },
+      {
+        "bodyType": "Child",
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/AtreidesArmor/AtreidesArmor_Child_east.png",
+        "variant": "east",
+        "width": 128
+      }
+    ]
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": null,
+    "playerCraftable": true,
+    "tradeable": true
+  },
+  "description": "Segmented House field plate worn over a duty uniform. It trades movement speed for protection. Olive cloth, restrained gold and the hawk identify Atreides service.",
+  "display": {
+    "featuredStats": [
+      "Mass",
+      "ArmorRating_Sharp",
+      "Insulation_Heat",
+      "MaxHitPoints"
+    ],
+    "preferredAsset": "south",
+    "preferredUnits": {
+      "ArmorRating_Blunt": "percent",
+      "ArmorRating_Heat": "percent",
+      "ArmorRating_Sharp": "percent",
+      "DeteriorationRate": "hpPerDay",
+      "EquipDelay": "s",
+      "Flammability": "percent",
+      "Insulation_Cold": "C",
+      "Insulation_Heat": "C",
+      "Mass": "kg",
+      "MaxHitPoints": "hp",
+      "WorkToMake": "work",
+      "stackLimit": "count"
+    },
+    "searchable": true,
+    "sectionOrder": [
+      "baseStats",
+      "armor",
+      "apparel",
+      "statOffsets",
+      "creation"
+    ],
+    "sectionTitles": {
+      "apparel": "Apparel",
+      "armor": "Armor",
+      "baseStats": "Base stats",
+      "creation": "Creation",
+      "statOffsets": "Stat offsets"
+    }
+  },
+  "id": "SoA_Apparel_AtreidesArmor",
+  "name": "Atreides field armor",
+  "notes": [
+    "Inherits from parent Def 'ApparelBase'.",
+    "Vanilla parent 'ApparelBase' player-facing stats use the bounded Core XML table checked against RimWorld 1.7.5021 rev1365; non-XML defaults remain cached fallbacks."
+  ],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [
+      "ElectricTailoringBench",
+      "HandTailoringBench"
+    ],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [],
+    "relatedMechanics": [],
+    "research": [
+      "SoA_CombatDoctrine"
+    ],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.1.0",
+  "sections": {
+    "apparel": {
+      "bodyPartGroups": [
+        "Torso",
+        "Neck",
+        "Shoulders",
+        "Arms"
+      ],
+      "layers": [
+        "Shell"
+      ],
+      "tags": [
+        "SoA_Atreides"
+      ],
+      "wornGraphicPath": "Things/SoA/PartOne/AtreidesArmor/AtreidesArmor"
+    },
+    "armor": {
+      "ArmorRating_Blunt": 0.32,
+      "ArmorRating_Heat": 0.3,
+      "ArmorRating_Sharp": 0.72,
+      "Insulation_Cold": 8,
+      "Insulation_Heat": 12
+    },
+    "creation": {
+      "costList": {
+        "Cloth": 45,
+        "ComponentIndustrial": 2,
+        "Steel": 75
+      },
+      "costStuffCount": null,
+      "defaultStuff": null,
+      "recipeUsers": [
+        "ElectricTailoringBench",
+        "HandTailoringBench"
+      ],
+      "researchPrerequisite": "SoA_CombatDoctrine",
+      "skillRequirements": {
+        "Crafting": 6
+      },
+      "stuffCategories": [],
+      "workToBuild": null,
+      "workToMake": 18000
+    },
+    "statOffsets": {
+      "MoveSpeed": -0.14
+    }
+  },
+  "slug": "atreides-field-armor",
+  "source": {
+    "code": [],
+    "defs": [
+      {
+        "defName": "SoA_Apparel_AtreidesArmor",
+        "kind": "ThingDef",
+        "path": "Defs/ThingDefs_Apparel/PartOneHouses.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {
+      "ArmorRating_Blunt": {
+        "source": "SoA_Apparel_AtreidesArmor",
+        "value": 0.32
+      },
+      "ArmorRating_Heat": {
+        "source": "SoA_Apparel_AtreidesArmor",
+        "value": 0.3
+      },
+      "ArmorRating_Sharp": {
+        "source": "SoA_Apparel_AtreidesArmor",
+        "value": 0.72
+      },
+      "EquipDelay": {
+        "source": "SoA_Apparel_AtreidesArmor",
+        "value": 4
+      },
+      "Flammability": {
+        "source": "SoA_Apparel_AtreidesArmor",
+        "value": 0.3
+      },
+      "Insulation_Cold": {
+        "source": "SoA_Apparel_AtreidesArmor",
+        "value": 8
+      },
+      "Insulation_Heat": {
+        "source": "SoA_Apparel_AtreidesArmor",
+        "value": 12
+      },
+      "Mass": {
+        "source": "SoA_Apparel_AtreidesArmor",
+        "value": 8
+      },
+      "MaxHitPoints": {
+        "source": "SoA_Apparel_AtreidesArmor",
+        "value": 280
+      },
+      "WorkToMake": {
+        "source": "SoA_Apparel_AtreidesArmor",
+        "value": 18000
+      },
+      "equippedStatOffsets": {
+        "MoveSpeed": {
+          "source": "SoA_Apparel_AtreidesArmor",
+          "value": -0.14
+        }
+      }
+    },
+    "resolved": {
+      "ArmorRating_Blunt": {
+        "source": {
+          "def": "SoA_Apparel_AtreidesArmor",
+          "type": "SoADef"
+        },
+        "unit": "percent",
+        "value": 0.32
+      },
+      "ArmorRating_Heat": {
+        "source": {
+          "def": "SoA_Apparel_AtreidesArmor",
+          "type": "SoADef"
+        },
+        "unit": "percent",
+        "value": 0.3
+      },
+      "ArmorRating_Sharp": {
+        "source": {
+          "def": "SoA_Apparel_AtreidesArmor",
+          "type": "SoADef"
+        },
+        "unit": "percent",
+        "value": 0.72
+      },
+      "Beauty": {
+        "source": {
+          "parent": "ApparelNoQualityBase",
+          "type": "CoreParent"
+        },
+        "value": -3
+      },
+      "DeteriorationRate": {
+        "source": {
+          "parent": "ApparelNoQualityBase",
+          "type": "CoreParent"
+        },
+        "unit": "hpPerDay",
+        "value": 2
+      },
+      "EquipDelay": {
+        "source": {
+          "def": "SoA_Apparel_AtreidesArmor",
+          "type": "SoADef"
+        },
+        "unit": "s",
+        "value": 4
+      },
+      "Flammability": {
+        "source": {
+          "def": "SoA_Apparel_AtreidesArmor",
+          "type": "SoADef"
+        },
+        "unit": "percent",
+        "value": 0.3
+      },
+      "Insulation_Cold": {
+        "source": {
+          "def": "SoA_Apparel_AtreidesArmor",
+          "type": "SoADef"
+        },
+        "unit": "C",
+        "value": 8
+      },
+      "Insulation_Heat": {
+        "source": {
+          "def": "SoA_Apparel_AtreidesArmor",
+          "type": "SoADef"
+        },
+        "unit": "C",
+        "value": 12
+      },
+      "Mass": {
+        "source": {
+          "def": "SoA_Apparel_AtreidesArmor",
+          "type": "SoADef"
+        },
+        "unit": "kg",
+        "value": 8
+      },
+      "MaxHitPoints": {
+        "source": {
+          "def": "SoA_Apparel_AtreidesArmor",
+          "type": "SoADef"
+        },
+        "unit": "hp",
+        "value": 280
+      },
+      "WorkToMake": {
+        "source": {
+          "def": "SoA_Apparel_AtreidesArmor",
+          "type": "SoADef"
+        },
+        "unit": "work",
+        "value": 18000
+      },
+      "equippedStatOffsets": {
+        "MoveSpeed": {
+          "source": {
+            "def": "SoA_Apparel_AtreidesArmor",
+            "type": "SoADef"
+          },
+          "value": -0.14
+        }
+      },
+      "stackLimit": {
+        "source": {
+          "field": "stackLimit",
+          "type": "ThingDefDefault"
+        },
+        "unit": "count",
+        "value": 1
+      },
+      "tradeability": {
+        "source": {
+          "field": "tradeability",
+          "type": "ThingDefDefault"
+        },
+        "value": "All"
+      }
+    }
+  },
+  "subtype": null,
+  "summary": "",
+  "type": "apparel",
+  "visibility": {
+    "wiki": "public"
+  },
+  "warnings": []
+}

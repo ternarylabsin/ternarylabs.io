@@ -1,0 +1,134 @@
+{
+  "assets": {
+    "primary": null,
+    "variantGroups": {},
+    "variants": []
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": null,
+    "playerCraftable": null,
+    "tradeable": null
+  },
+  "description": "",
+  "display": {
+    "featuredStats": [
+      "combatPower"
+    ],
+    "preferredAsset": null,
+    "preferredUnits": {},
+    "searchable": true,
+    "sectionOrder": [
+      "baseStats",
+      "pawn"
+    ],
+    "sectionTitles": {
+      "baseStats": "Base stats",
+      "pawn": "Pawn"
+    }
+  },
+  "id": "SoA_AtreidesFactor",
+  "name": "Atreides factor",
+  "notes": [
+    "Inherits from parent Def 'OutlanderBase'."
+  ],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [
+      "SoA_Apparel_AtreidesArmor",
+      "SoA_Apparel_AtreidesHelmet",
+      "SoA_Apparel_AtreidesMantle",
+      "SoA_Apparel_AtreidesUniform",
+      "SoA_Atreides",
+      "SoA_Gun_JabalSpitdart",
+      "SoA_Gun_MaulaPistol",
+      "SoA_Weapon_Crysknife"
+    ],
+    "relatedMechanics": [
+      "mechanic.sandwalking"
+    ],
+    "research": [],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.1.0",
+  "sections": {
+    "pawn": {
+      "apparelMoney": {
+        "max": 0,
+        "min": 0
+      },
+      "apparelRequired": [
+        "SoA_Apparel_AtreidesMantle",
+        "SoA_Apparel_AtreidesUniform"
+      ],
+      "apparelTags": [
+        "SoA_Atreides"
+      ],
+      "combatPower": 45,
+      "defaultFactionDef": "SoA_Atreides",
+      "initialResistanceRange": {
+        "max": 15,
+        "min": 9
+      },
+      "initialWillRange": {
+        "max": 3,
+        "min": 1
+      },
+      "isFighter": false,
+      "race": "Human",
+      "trader": true,
+      "weaponMoney": {
+        "max": 420,
+        "min": 250
+      },
+      "weaponTags": [
+        "SoA_SmugglerMelee",
+        "SoA_SmugglerRanged"
+      ]
+    }
+  },
+  "slug": "atreides-factor",
+  "source": {
+    "code": [],
+    "defs": [
+      {
+        "defName": "SoA_AtreidesFactor",
+        "kind": "PawnKindDef",
+        "path": "Defs/PawnKindDefs/PartOneHouses.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {
+      "combatPower": {
+        "source": "SoA_AtreidesFactor",
+        "value": 45
+      }
+    },
+    "resolved": {
+      "combatPower": {
+        "source": {
+          "def": "SoA_AtreidesFactor",
+          "type": "SoADef"
+        },
+        "value": 45
+      }
+    }
+  },
+  "subtype": null,
+  "summary": "",
+  "type": "pawn",
+  "visibility": {
+    "wiki": "public"
+  },
+  "warnings": [
+    "Vanilla parent 'OutlanderBase' is not in the bounded Core resolver; inherited stats may be incomplete."
+  ]
+}

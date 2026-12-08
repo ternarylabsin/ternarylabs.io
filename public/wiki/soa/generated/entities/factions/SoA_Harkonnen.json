@@ -1,0 +1,85 @@
+{
+  "assets": {
+    "primary": null,
+    "variantGroups": {},
+    "variants": []
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": null,
+    "playerCraftable": null,
+    "tradeable": null
+  },
+  "description": "Harkonnen soldiers and officers enforce their holdings in dark segmented plate. Civilian personnel and factors wear the House’s ribbed duty clothing and severe mantles. Black banners, industrial dining furniture and paneled floors distinguish their compounds.\n\nThe House begins hostile to the player and opposed to Atreides. New worlds include its settlements. Existing worlds can add missing Great Houses from Sands of Arrakis mod settings, preserving established factions and defeated Houses. Further House-specific campaigns belong to later expansions.",
+  "display": {
+    "featuredStats": [],
+    "preferredAsset": null,
+    "preferredUnits": {},
+    "searchable": true,
+    "sectionOrder": [
+      "faction"
+    ],
+    "sectionTitles": {
+      "faction": "Faction"
+    }
+  },
+  "id": "SoA_Harkonnen",
+  "name": "House Harkonnen",
+  "notes": [
+    "Inherits from parent Def 'OutlanderFactionBase'."
+  ],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [
+      "SoA_HarkonnenSoldier"
+    ],
+    "relatedMechanics": [],
+    "research": [],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.1.0",
+  "sections": {
+    "faction": {
+      "allowedCultures": [
+        "SoA_Culture_Harkonnen"
+      ],
+      "basicMemberKind": "SoA_HarkonnenSoldier",
+      "leaderTitle": "baron",
+      "techLevel": null
+    }
+  },
+  "slug": "house-harkonnen-soa-harkonnen",
+  "source": {
+    "code": [
+      {
+        "path": "Source/SandsOfArrakis/World/SoAGreatHouses.cs",
+        "purpose": "References SoA_Harkonnen"
+      }
+    ],
+    "defs": [
+      {
+        "defName": "SoA_Harkonnen",
+        "kind": "FactionDef",
+        "path": "Defs/FactionDefs/PartOneHouses.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {},
+    "resolved": {}
+  },
+  "subtype": null,
+  "summary": "A hostile Great House of black-armored troops, severe court dress and industrial compounds.",
+  "type": "faction",
+  "visibility": {
+    "wiki": "public"
+  },
+  "warnings": []
+}

@@ -1,0 +1,85 @@
+{
+  "assets": {
+    "primary": null,
+    "variantGroups": {},
+    "variants": []
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": null,
+    "playerCraftable": null,
+    "tradeable": null
+  },
+  "description": "Atreides holdings stand beside the existing Fremen, Imperial and commercial factions. Soldiers and officers wear field armor over duty uniforms; civilians and factors use court mantles. Their compounds use House banners, dining furniture and floor panels.\n\nThe House begins neutral to the player and opposed to Harkonnen. New worlds include its settlements. Existing worlds can add missing Great Houses from Sands of Arrakis mod settings; existing factions and defeated Houses remain unchanged. House campaign systems will expand in later mods.",
+  "display": {
+    "featuredStats": [],
+    "preferredAsset": null,
+    "preferredUnits": {},
+    "searchable": true,
+    "sectionOrder": [
+      "faction"
+    ],
+    "sectionTitles": {
+      "faction": "Faction"
+    }
+  },
+  "id": "SoA_Atreides",
+  "name": "House Atreides",
+  "notes": [
+    "Inherits from parent Def 'OutlanderFactionBase'."
+  ],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [
+      "SoA_AtreidesSoldier"
+    ],
+    "relatedMechanics": [],
+    "research": [],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.1.0",
+  "sections": {
+    "faction": {
+      "allowedCultures": [
+        "SoA_Culture_Atreides"
+      ],
+      "basicMemberKind": "SoA_AtreidesSoldier",
+      "leaderTitle": "duke",
+      "techLevel": null
+    }
+  },
+  "slug": "house-atreides",
+  "source": {
+    "code": [
+      {
+        "path": "Source/SandsOfArrakis/World/SoAGreatHouses.cs",
+        "purpose": "References SoA_Atreides"
+      }
+    ],
+    "defs": [
+      {
+        "defName": "SoA_Atreides",
+        "kind": "FactionDef",
+        "path": "Defs/FactionDefs/PartOneHouses.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {},
+    "resolved": {}
+  },
+  "subtype": null,
+  "summary": "The hawk-bearing Great House brings disciplined soldiers, civilian factors and olive-and-gold interiors to Arrakis.",
+  "type": "faction",
+  "visibility": {
+    "wiki": "public"
+  },
+  "warnings": []
+}

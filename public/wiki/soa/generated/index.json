@@ -1422,6 +1422,42 @@
       "type": "building",
       "visibility": "public"
     },
+    "SoA_Apparel_AtreidesArmor": {
+      "inCatalog": true,
+      "name": "Atreides field armor",
+      "path": "entities/apparel/SoA_Apparel_AtreidesArmor.json",
+      "searchable": true,
+      "slug": "atreides-field-armor",
+      "type": "apparel",
+      "visibility": "public"
+    },
+    "SoA_Apparel_AtreidesHelmet": {
+      "inCatalog": true,
+      "name": "Atreides field helmet",
+      "path": "entities/apparel/SoA_Apparel_AtreidesHelmet.json",
+      "searchable": true,
+      "slug": "atreides-field-helmet",
+      "type": "apparel",
+      "visibility": "public"
+    },
+    "SoA_Apparel_AtreidesMantle": {
+      "inCatalog": true,
+      "name": "Atreides court mantle",
+      "path": "entities/apparel/SoA_Apparel_AtreidesMantle.json",
+      "searchable": true,
+      "slug": "atreides-court-mantle",
+      "type": "apparel",
+      "visibility": "public"
+    },
+    "SoA_Apparel_AtreidesUniform": {
+      "inCatalog": true,
+      "name": "Atreides duty uniform",
+      "path": "entities/apparel/SoA_Apparel_AtreidesUniform.json",
+      "searchable": true,
+      "slug": "atreides-duty-uniform",
+      "type": "apparel",
+      "visibility": "public"
+    },
     "SoA_Apparel_CivilianHoltzmanBelt": {
       "inCatalog": true,
       "name": "civilian Holtzman belt",
@@ -1437,6 +1473,42 @@
       "path": "entities/apparel/SoA_Apparel_FremenMask.json",
       "searchable": true,
       "slug": "fremen-reclamation-mask",
+      "type": "apparel",
+      "visibility": "public"
+    },
+    "SoA_Apparel_HarkonnenArmor": {
+      "inCatalog": true,
+      "name": "Harkonnen field armor",
+      "path": "entities/apparel/SoA_Apparel_HarkonnenArmor.json",
+      "searchable": true,
+      "slug": "harkonnen-field-armor",
+      "type": "apparel",
+      "visibility": "public"
+    },
+    "SoA_Apparel_HarkonnenHelmet": {
+      "inCatalog": true,
+      "name": "Harkonnen field helmet",
+      "path": "entities/apparel/SoA_Apparel_HarkonnenHelmet.json",
+      "searchable": true,
+      "slug": "harkonnen-field-helmet",
+      "type": "apparel",
+      "visibility": "public"
+    },
+    "SoA_Apparel_HarkonnenMantle": {
+      "inCatalog": true,
+      "name": "Harkonnen court mantle",
+      "path": "entities/apparel/SoA_Apparel_HarkonnenMantle.json",
+      "searchable": true,
+      "slug": "harkonnen-court-mantle",
+      "type": "apparel",
+      "visibility": "public"
+    },
+    "SoA_Apparel_HarkonnenUniform": {
+      "inCatalog": true,
+      "name": "Harkonnen duty uniform",
+      "path": "entities/apparel/SoA_Apparel_HarkonnenUniform.json",
+      "searchable": true,
+      "slug": "harkonnen-duty-uniform",
       "type": "apparel",
       "visibility": "public"
     },
@@ -1556,6 +1628,114 @@
       "slug": "assemble-imported-lasgun",
       "type": "recipe",
       "visibility": "public"
+    },
+    "SoA_Atreides": {
+      "inCatalog": true,
+      "name": "House Atreides",
+      "path": "entities/factions/SoA_Atreides.json",
+      "searchable": true,
+      "slug": "house-atreides",
+      "type": "faction",
+      "visibility": "public"
+    },
+    "SoA_AtreidesBanner": {
+      "inCatalog": true,
+      "name": "Atreides banner",
+      "path": "entities/buildings/SoA_AtreidesBanner.json",
+      "searchable": true,
+      "slug": "atreides-banner",
+      "type": "building",
+      "visibility": "public"
+    },
+    "SoA_AtreidesChair": {
+      "inCatalog": true,
+      "name": "Atreides chair",
+      "path": "entities/buildings/SoA_AtreidesChair.json",
+      "searchable": true,
+      "slug": "atreides-chair",
+      "type": "building",
+      "visibility": "public"
+    },
+    "SoA_AtreidesCivilian": {
+      "inCatalog": true,
+      "name": "Atreides civilian",
+      "path": "entities/pawns/SoA_AtreidesCivilian.json",
+      "searchable": true,
+      "slug": "atreides-civilian",
+      "type": "pawn",
+      "visibility": "public"
+    },
+    "SoA_AtreidesFactor": {
+      "inCatalog": true,
+      "name": "Atreides factor",
+      "path": "entities/pawns/SoA_AtreidesFactor.json",
+      "searchable": true,
+      "slug": "atreides-factor",
+      "type": "pawn",
+      "visibility": "public"
+    },
+    "SoA_AtreidesFloor": {
+      "inCatalog": true,
+      "name": "Atreides floor panels",
+      "path": "entities/other/SoA_AtreidesFloor.json",
+      "searchable": true,
+      "slug": "atreides-floor-panels",
+      "type": "terrain",
+      "visibility": "public"
+    },
+    "SoA_AtreidesOfficer": {
+      "inCatalog": true,
+      "name": "Atreides officer",
+      "path": "entities/pawns/SoA_AtreidesOfficer.json",
+      "searchable": true,
+      "slug": "atreides-officer",
+      "type": "pawn",
+      "visibility": "public"
+    },
+    "SoA_AtreidesSoldier": {
+      "inCatalog": true,
+      "name": "Atreides soldier",
+      "path": "entities/pawns/SoA_AtreidesSoldier.json",
+      "searchable": true,
+      "slug": "atreides-soldier",
+      "type": "pawn",
+      "visibility": "public"
+    },
+    "SoA_AtreidesTable": {
+      "inCatalog": true,
+      "name": "Atreides table",
+      "path": "entities/buildings/SoA_AtreidesTable.json",
+      "searchable": true,
+      "slug": "atreides-table",
+      "type": "building",
+      "visibility": "public"
+    },
+    "SoA_Atreides_SoA_FremenSietch_Relation": {
+      "inCatalog": false,
+      "name": "SoA_Atreides_SoA_FremenSietch_Relation",
+      "path": "entities/other/SoA_Atreides_SoA_FremenSietch_Relation.json",
+      "searchable": false,
+      "slug": "soa-atreides-soa-fremensietch-relation",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Atreides_SoA_Imperium_Relation": {
+      "inCatalog": false,
+      "name": "SoA_Atreides_SoA_Imperium_Relation",
+      "path": "entities/other/SoA_Atreides_SoA_Imperium_Relation.json",
+      "searchable": false,
+      "slug": "soa-atreides-soa-imperium-relation",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Atreides_World": {
+      "inCatalog": false,
+      "name": "Atreides world profile",
+      "path": "entities/other/SoA_Atreides_World.json",
+      "searchable": false,
+      "slug": "atreides-world-profile",
+      "type": "other",
+      "visibility": "technical"
     },
     "SoA_Base_CHOAM": {
       "inCatalog": true,
@@ -1799,6 +1979,15 @@
       "slug": "shield-wall",
       "type": "biome",
       "visibility": "public"
+    },
+    "SoA_BiotechSupport": {
+      "inCatalog": false,
+      "name": "Biotech",
+      "path": "entities/other/SoA_BiotechSupport.json",
+      "searchable": false,
+      "slug": "biotech",
+      "type": "other",
+      "visibility": "technical"
     },
     "SoA_BrewSietchTea": {
       "inCatalog": true,
@@ -2160,12 +2349,30 @@
       "type": "culture",
       "visibility": "public"
     },
+    "SoA_Culture_Atreides": {
+      "inCatalog": true,
+      "name": "House Atreides",
+      "path": "entities/other/SoA_Culture_Atreides.json",
+      "searchable": true,
+      "slug": "house-atreides-soa-culture-atreides",
+      "type": "culture",
+      "visibility": "public"
+    },
     "SoA_Culture_Fremen": {
       "inCatalog": true,
       "name": "Fremen",
       "path": "entities/other/SoA_Culture_Fremen.json",
       "searchable": true,
       "slug": "fremen",
+      "type": "culture",
+      "visibility": "public"
+    },
+    "SoA_Culture_Harkonnen": {
+      "inCatalog": true,
+      "name": "House Harkonnen",
+      "path": "entities/other/SoA_Culture_Harkonnen.json",
+      "searchable": true,
+      "slug": "house-harkonnen",
       "type": "culture",
       "visibility": "public"
     },
@@ -2907,6 +3114,123 @@
       "type": "item",
       "visibility": "public"
     },
+    "SoA_Harkonnen": {
+      "inCatalog": true,
+      "name": "House Harkonnen",
+      "path": "entities/factions/SoA_Harkonnen.json",
+      "searchable": true,
+      "slug": "house-harkonnen-soa-harkonnen",
+      "type": "faction",
+      "visibility": "public"
+    },
+    "SoA_HarkonnenBanner": {
+      "inCatalog": true,
+      "name": "Harkonnen banner",
+      "path": "entities/buildings/SoA_HarkonnenBanner.json",
+      "searchable": true,
+      "slug": "harkonnen-banner",
+      "type": "building",
+      "visibility": "public"
+    },
+    "SoA_HarkonnenChair": {
+      "inCatalog": true,
+      "name": "Harkonnen chair",
+      "path": "entities/buildings/SoA_HarkonnenChair.json",
+      "searchable": true,
+      "slug": "harkonnen-chair",
+      "type": "building",
+      "visibility": "public"
+    },
+    "SoA_HarkonnenCivilian": {
+      "inCatalog": true,
+      "name": "Harkonnen civilian",
+      "path": "entities/pawns/SoA_HarkonnenCivilian.json",
+      "searchable": true,
+      "slug": "harkonnen-civilian",
+      "type": "pawn",
+      "visibility": "public"
+    },
+    "SoA_HarkonnenFactor": {
+      "inCatalog": true,
+      "name": "Harkonnen factor",
+      "path": "entities/pawns/SoA_HarkonnenFactor.json",
+      "searchable": true,
+      "slug": "harkonnen-factor",
+      "type": "pawn",
+      "visibility": "public"
+    },
+    "SoA_HarkonnenFloor": {
+      "inCatalog": true,
+      "name": "Harkonnen floor panels",
+      "path": "entities/other/SoA_HarkonnenFloor.json",
+      "searchable": true,
+      "slug": "harkonnen-floor-panels",
+      "type": "terrain",
+      "visibility": "public"
+    },
+    "SoA_HarkonnenOfficer": {
+      "inCatalog": true,
+      "name": "Harkonnen officer",
+      "path": "entities/pawns/SoA_HarkonnenOfficer.json",
+      "searchable": true,
+      "slug": "harkonnen-officer",
+      "type": "pawn",
+      "visibility": "public"
+    },
+    "SoA_HarkonnenSoldier": {
+      "inCatalog": true,
+      "name": "Harkonnen soldier",
+      "path": "entities/pawns/SoA_HarkonnenSoldier.json",
+      "searchable": true,
+      "slug": "harkonnen-soldier",
+      "type": "pawn",
+      "visibility": "public"
+    },
+    "SoA_HarkonnenTable": {
+      "inCatalog": true,
+      "name": "Harkonnen table",
+      "path": "entities/buildings/SoA_HarkonnenTable.json",
+      "searchable": true,
+      "slug": "harkonnen-table",
+      "type": "building",
+      "visibility": "public"
+    },
+    "SoA_Harkonnen_SoA_Atreides_Relation": {
+      "inCatalog": false,
+      "name": "SoA_Harkonnen_SoA_Atreides_Relation",
+      "path": "entities/other/SoA_Harkonnen_SoA_Atreides_Relation.json",
+      "searchable": false,
+      "slug": "soa-harkonnen-soa-atreides-relation",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Harkonnen_SoA_FremenSietch_Relation": {
+      "inCatalog": false,
+      "name": "SoA_Harkonnen_SoA_FremenSietch_Relation",
+      "path": "entities/other/SoA_Harkonnen_SoA_FremenSietch_Relation.json",
+      "searchable": false,
+      "slug": "soa-harkonnen-soa-fremensietch-relation",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Harkonnen_SoA_Imperium_Relation": {
+      "inCatalog": false,
+      "name": "SoA_Harkonnen_SoA_Imperium_Relation",
+      "path": "entities/other/SoA_Harkonnen_SoA_Imperium_Relation.json",
+      "searchable": false,
+      "slug": "soa-harkonnen-soa-imperium-relation",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_Harkonnen_World": {
+      "inCatalog": false,
+      "name": "Harkonnen world profile",
+      "path": "entities/other/SoA_Harkonnen_World.json",
+      "searchable": false,
+      "slug": "harkonnen-world-profile",
+      "type": "other",
+      "visibility": "technical"
+    },
     "SoA_HarvestSpice": {
       "inCatalog": false,
       "name": "SoA_HarvestSpice",
@@ -2976,6 +3300,15 @@
       "path": "entities/other/SoA_HouseRivalry.json",
       "searchable": false,
       "slug": "soa-houserivalry",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_HouseTechnology": {
+      "inCatalog": false,
+      "name": "Great Houses",
+      "path": "entities/other/SoA_HouseTechnology.json",
+      "searchable": false,
+      "slug": "great-houses",
       "type": "other",
       "visibility": "technical"
     },
@@ -3384,12 +3717,30 @@
       "type": "song",
       "visibility": "public"
     },
+    "SoA_NamerFactionAtreides": {
+      "inCatalog": false,
+      "name": "SoA_NamerFactionAtreides",
+      "path": "entities/other/SoA_NamerFactionAtreides.json",
+      "searchable": false,
+      "slug": "soa-namerfactionatreides",
+      "type": "other",
+      "visibility": "technical"
+    },
     "SoA_NamerFactionFremen": {
       "inCatalog": false,
       "name": "SoA_NamerFactionFremen",
       "path": "entities/other/SoA_NamerFactionFremen.json",
       "searchable": false,
       "slug": "soa-namerfactionfremen",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_NamerFactionHarkonnen": {
+      "inCatalog": false,
+      "name": "SoA_NamerFactionHarkonnen",
+      "path": "entities/other/SoA_NamerFactionHarkonnen.json",
+      "searchable": false,
+      "slug": "soa-namerfactionharkonnen",
       "type": "other",
       "visibility": "technical"
     },
@@ -3474,12 +3825,30 @@
       "type": "other",
       "visibility": "technical"
     },
+    "SoA_NamerSettlementAtreides": {
+      "inCatalog": false,
+      "name": "SoA_NamerSettlementAtreides",
+      "path": "entities/other/SoA_NamerSettlementAtreides.json",
+      "searchable": false,
+      "slug": "soa-namersettlementatreides",
+      "type": "other",
+      "visibility": "technical"
+    },
     "SoA_NamerSettlementFremen": {
       "inCatalog": false,
       "name": "SoA_NamerSettlementFremen",
       "path": "entities/other/SoA_NamerSettlementFremen.json",
       "searchable": false,
       "slug": "soa-namersettlementfremen",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_NamerSettlementHarkonnen": {
+      "inCatalog": false,
+      "name": "SoA_NamerSettlementHarkonnen",
+      "path": "entities/other/SoA_NamerSettlementHarkonnen.json",
+      "searchable": false,
+      "slug": "soa-namersettlementharkonnen",
       "type": "other",
       "visibility": "technical"
     },
@@ -3509,6 +3878,69 @@
       "slug": "soa-operatespiceextractor",
       "type": "other",
       "visibility": "technical"
+    },
+    "SoA_Ornithopter": {
+      "inCatalog": true,
+      "name": "ornithopter",
+      "path": "entities/buildings/SoA_Ornithopter.json",
+      "searchable": true,
+      "slug": "ornithopter",
+      "type": "building",
+      "visibility": "public"
+    },
+    "SoA_OrnithopterFlight": {
+      "inCatalog": false,
+      "name": "ornithopter",
+      "path": "entities/other/SoA_OrnithopterFlight.json",
+      "searchable": false,
+      "slug": "ornithopter-soa-ornithopterflight",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_OrnithopterLandingSite": {
+      "inCatalog": false,
+      "name": "ornithopter landing site",
+      "path": "entities/other/SoA_OrnithopterLandingSite.json",
+      "searchable": false,
+      "slug": "ornithopter-landing-site",
+      "type": "other",
+      "visibility": "technical"
+    },
+    "SoA_OrnithopterPassBy": {
+      "inCatalog": false,
+      "name": "SoA_OrnithopterPassBy",
+      "path": "entities/other/SoA_OrnithopterPassBy.json",
+      "searchable": false,
+      "slug": "soa-ornithopterpassby",
+      "type": "sound",
+      "visibility": "technical"
+    },
+    "SoA_OrnithopterStartup": {
+      "inCatalog": false,
+      "name": "SoA_OrnithopterStartup",
+      "path": "entities/other/SoA_OrnithopterStartup.json",
+      "searchable": false,
+      "slug": "soa-ornithopterstartup",
+      "type": "sound",
+      "visibility": "technical"
+    },
+    "SoA_OrnithopterTakeoff": {
+      "inCatalog": false,
+      "name": "SoA_OrnithopterTakeoff",
+      "path": "entities/other/SoA_OrnithopterTakeoff.json",
+      "searchable": false,
+      "slug": "soa-ornithoptertakeoff",
+      "type": "sound",
+      "visibility": "technical"
+    },
+    "SoA_OrnithopterTransport": {
+      "inCatalog": true,
+      "name": "ornithopter transport",
+      "path": "entities/research/SoA_OrnithopterTransport.json",
+      "searchable": true,
+      "slug": "ornithopter-transport",
+      "type": "research",
+      "visibility": "public"
     },
     "SoA_PackSpiceBale": {
       "inCatalog": true,

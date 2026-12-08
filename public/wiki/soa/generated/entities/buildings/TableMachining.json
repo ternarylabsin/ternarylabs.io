@@ -149,11 +149,6 @@
         "xpath": "Defs/ThingDef[defName=\"TableMachining\"]/label"
       },
       {
-        "class": "PatchOperationRemove",
-        "path": "Patches/Patch_CoreProduction.xml",
-        "xpath": "Defs/ThingDef[defName=\"TableMachining\"]/recipes/li[text()=\"ButcherCorpseMechanoid\"]"
-      },
-      {
         "class": "PatchOperationConditional",
         "path": "Patches/Patch_SoAIndustryColonyArt.xml",
         "xpath": "Defs/ThingDef[defName=\"TableMachining\"]/graphicData/texPath"

@@ -1,0 +1,72 @@
+{
+  "assets": {
+    "primary": null,
+    "variantGroups": {},
+    "variants": []
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": null,
+    "playerCraftable": null,
+    "tradeable": null
+  },
+  "description": "A temporary landing area. Keep the aircraft clear and fuel it before leaving.",
+  "display": {
+    "featuredStats": [],
+    "preferredAsset": null,
+    "preferredUnits": {},
+    "searchable": true,
+    "sectionOrder": [
+      "baseStats"
+    ],
+    "sectionTitles": {
+      "baseStats": "Base stats"
+    }
+  },
+  "id": "SoA_OrnithopterLandingSite",
+  "name": "ornithopter landing site",
+  "notes": [],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [],
+    "relatedMechanics": [],
+    "research": [],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.1.0",
+  "sections": {},
+  "slug": "ornithopter-landing-site",
+  "source": {
+    "code": [
+      {
+        "path": "Source/SandsOfArrakis/Transport/SoAOrnithopter.cs",
+        "purpose": "References SoA_OrnithopterLandingSite"
+      }
+    ],
+    "defs": [
+      {
+        "defName": "SoA_OrnithopterLandingSite",
+        "kind": "WorldObjectDef",
+        "path": "Defs/ThingDefs_Buildings/Ornithopter.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {},
+    "resolved": {}
+  },
+  "subtype": "WorldObjectDef",
+  "summary": "",
+  "type": "other",
+  "visibility": {
+    "wiki": "technical"
+  },
+  "warnings": []
+}

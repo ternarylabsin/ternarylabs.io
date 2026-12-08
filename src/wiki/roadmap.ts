@@ -242,6 +242,7 @@ export const ROADMAP_BRANCHES: RoadmapNode[] = [
     unlocks: ['Dynastic campaigns', 'Guild-backed travel leverage', 'Imperium-scale endgame outcomes'],
     related: ['Ways of the Desert', 'Bloodlines of the Imperium', 'Beyond the Shield Wall'],
     currentNotes: [
+      'Core includes Atreides and Harkonnen factions, uniforms, armor, court clothing, and settlement furnishings. This branch expands their political systems.',
       'The political fantasy begins once a colony is more than a remote survival outpost and becomes a meaningful actor in the spice economy.',
       'Power should bring obligations, enemies, and ceremony instead of acting like a simple reward track.',
     ],
@@ -312,14 +313,14 @@ export const ROADMAP_BRANCHES: RoadmapNode[] = [
     subtitle: 'Mobility, expeditions, harvesters, and eventual offworld travel',
     category: 'Travel and Scale',
     description:
-      'Odyssey becomes the mobility framework for ornithopters, deep desert expeditions, industrial spice operations, worm riding, and eventually the wider Imperium.',
+      'This future Odyssey branch expands expeditions, industrial spice operations, and travel beyond Arrakis. Basic ornithopter passenger and cargo transport is part of Core and does not require Odyssey.',
     status: 'far-future',
     icon: 'orbit',
     rimworldLayer: 'Odyssey',
     rimworldDlc: 'RimWorld - Odyssey',
     networkArea: 'beyond',
     keySystems: [
-      'Ornithopters and rapid deployment',
+      'Advanced aircraft missions and rapid deployment',
       'Carryalls, harvesters, and large-scale spice extraction',
       'Deep desert expeditions and remote operations',
       'Worm riding as advanced Fremen mobility',
@@ -329,6 +330,7 @@ export const ROADMAP_BRANCHES: RoadmapNode[] = [
     unlocks: ['Imperial movement systems', 'Remote desert stories', 'Future worlds beyond Arrakis'],
     related: ['The Desert Planet', 'Ways of the Desert', 'The Great Houses'],
     currentNotes: [
+      'Core provides a reusable eight-seat ornithopter for surface transport, with animated blade wings, chemfuel use, and saved passenger and cargo ownership.',
       'This branch matters because Dune is as much about controlling movement through danger as it is about controlling territory.',
       'Offworld travel only makes sense after Arrakis itself becomes rich enough to deserve leaving and returning to.',
     ],

@@ -1,0 +1,204 @@
+{
+  "assets": {
+    "primary": {
+      "height": 256,
+      "kind": "buildingSprite",
+      "repoPath": "Textures/Things/SoA/PartOne/HarkonnenChair.png",
+      "width": 256
+    },
+    "variantGroups": {},
+    "variants": []
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": true,
+    "playerCraftable": null,
+    "tradeable": null
+  },
+  "description": "House Harkonnen chair. Black industrial surfaces and severe ribbed panels.",
+  "display": {
+    "featuredStats": [
+      "MaxHitPoints",
+      "WorkToBuild",
+      "Mass",
+      "Flammability"
+    ],
+    "preferredAsset": "primary",
+    "preferredUnits": {
+      "Flammability": "percent",
+      "Mass": "kg",
+      "MaxHitPoints": "hp",
+      "SellPriceFactor": "percent",
+      "WorkToBuild": "work"
+    },
+    "searchable": true,
+    "sectionOrder": [
+      "baseStats",
+      "construction"
+    ],
+    "sectionTitles": {
+      "baseStats": "Base stats",
+      "construction": "Construction"
+    }
+  },
+  "id": "SoA_HarkonnenChair",
+  "name": "Harkonnen chair",
+  "notes": [
+    "Inherits from parent Def 'BuildingBase'."
+  ],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [],
+    "relatedMechanics": [],
+    "research": [
+      "SoA_ArrakisSurvival"
+    ],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.1.0",
+  "sections": {
+    "construction": {
+      "costList": {
+        "Cloth": 15,
+        "Steel": 35
+      },
+      "costStuffCount": null,
+      "defaultStuff": null,
+      "designationCategory": "Furniture",
+      "researchPrerequisites": [
+        "SoA_ArrakisSurvival"
+      ],
+      "size": "(1,1)",
+      "stuffCategories": [],
+      "workToBuild": 3000,
+      "workToMake": null
+    }
+  },
+  "slug": "harkonnen-chair",
+  "source": {
+    "code": [],
+    "defs": [
+      {
+        "defName": "SoA_HarkonnenChair",
+        "kind": "ThingDef",
+        "path": "Defs/ThingDefs_Buildings/PartOneHouses.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {
+      "Beauty": {
+        "source": "SoA_HarkonnenChair",
+        "value": 4
+      },
+      "Comfort": {
+        "source": "SoA_HarkonnenChair",
+        "value": 0.8
+      },
+      "Flammability": {
+        "source": "SoA_HarkonnenChair",
+        "value": 0.6
+      },
+      "Mass": {
+        "source": "SoA_HarkonnenChair",
+        "value": 12
+      },
+      "MaxHitPoints": {
+        "source": "SoA_HarkonnenChair",
+        "value": 180
+      },
+      "WorkToBuild": {
+        "source": "SoA_HarkonnenChair",
+        "value": 3000
+      },
+      "rotatable": {
+        "source": "SoA_HarkonnenChair",
+        "value": false
+      }
+    },
+    "resolved": {
+      "Beauty": {
+        "source": {
+          "def": "SoA_HarkonnenChair",
+          "type": "SoADef"
+        },
+        "value": 4
+      },
+      "Comfort": {
+        "source": {
+          "def": "SoA_HarkonnenChair",
+          "type": "SoADef"
+        },
+        "value": 0.8
+      },
+      "Flammability": {
+        "source": {
+          "def": "SoA_HarkonnenChair",
+          "type": "SoADef"
+        },
+        "unit": "percent",
+        "value": 0.6
+      },
+      "Mass": {
+        "source": {
+          "def": "SoA_HarkonnenChair",
+          "type": "SoADef"
+        },
+        "unit": "kg",
+        "value": 12
+      },
+      "MaxHitPoints": {
+        "source": {
+          "def": "SoA_HarkonnenChair",
+          "type": "SoADef"
+        },
+        "unit": "hp",
+        "value": 180
+      },
+      "SellPriceFactor": {
+        "source": {
+          "parent": "BuildingBase",
+          "type": "SoAParent"
+        },
+        "unit": "percent",
+        "value": 0.7
+      },
+      "WorkToBuild": {
+        "source": {
+          "def": "SoA_HarkonnenChair",
+          "type": "SoADef"
+        },
+        "unit": "work",
+        "value": 3000
+      },
+      "pathCost": {
+        "source": {
+          "field": "pathCost",
+          "type": "ThingDefDefault"
+        },
+        "value": 0
+      },
+      "rotatable": {
+        "source": {
+          "def": "SoA_HarkonnenChair",
+          "type": "SoADef"
+        },
+        "value": false
+      }
+    }
+  },
+  "subtype": null,
+  "summary": "",
+  "type": "building",
+  "visibility": {
+    "wiki": "public"
+  },
+  "warnings": []
+}

@@ -1,0 +1,221 @@
+{
+  "assets": {
+    "primary": {
+      "height": 581,
+      "kind": "buildingSprite",
+      "repoPath": "Textures/Things/SoA/PartOne/Ornithopter/Body.png",
+      "width": 223
+    },
+    "variantGroups": {
+      "menuIcon": "Textures/Things/SoA/PartOne/Ornithopter/Icon.png"
+    },
+    "variants": [
+      {
+        "height": 512,
+        "kind": "itemIcon",
+        "repoPath": "Textures/Things/SoA/PartOne/Ornithopter/Icon.png",
+        "variant": "menuIcon",
+        "width": 512
+      }
+    ]
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": true,
+    "playerCraftable": null,
+    "tradeable": null
+  },
+  "description": "Beyond the sietch, an ornithopter can turn a long trek into a short flight. Its hinged blades unfold beside the cockpit, accelerate, then fold again after landing. The craft returns intact for refueling and repair.\n\nResearch ornithopter transport in the Great Houses tab, after desert logistics and microelectronics. Load through the aircraft’s native transporter controls. Eight seats include a conscious colonist pilot, and people plus equipment share 600 kg of capacity. The tank holds 200 chemfuel; each flight costs 8 plus 1.5 times the tile distance, up to 120 tiles. Carry return fuel.\n\nKeep a 13 by 9 cell pad clear of roofs and obstacles. Choose your colony or an unoccupied surface tile, then a clear landing cell when a map already exists. New landing sites are temporary maps. The craft searches for another clear cell if a selected pad is blocked, and returns to the origin if no safe landing is available. Occupied NPC locations, oceans and other planetary layers are unavailable.\n\nRequires Core and Harmony only. There is no flight combat, orbital travel or Odyssey dependency. The Imperial scenario’s grounded transport is a different building.",
+  "display": {
+    "featuredStats": [
+      "MaxHitPoints",
+      "WorkToBuild",
+      "Mass",
+      "Flammability"
+    ],
+    "preferredAsset": "primary",
+    "preferredUnits": {
+      "Flammability": "percent",
+      "Mass": "kg",
+      "MaxHitPoints": "hp",
+      "SellPriceFactor": "percent",
+      "WorkToBuild": "work"
+    },
+    "searchable": true,
+    "sectionOrder": [
+      "baseStats",
+      "construction"
+    ],
+    "sectionTitles": {
+      "baseStats": "Base stats",
+      "construction": "Construction"
+    }
+  },
+  "id": "SoA_Ornithopter",
+  "name": "ornithopter",
+  "notes": [
+    "Inherits from parent Def 'BuildingBase'."
+  ],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [],
+    "relatedMechanics": [],
+    "research": [
+      "SoA_OrnithopterTransport"
+    ],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.1.0",
+  "sections": {
+    "construction": {
+      "costList": {
+        "ComponentIndustrial": 18,
+        "ComponentSpacer": 4,
+        "Plasteel": 120,
+        "Steel": 800
+      },
+      "costStuffCount": null,
+      "defaultStuff": null,
+      "designationCategory": "Misc",
+      "researchPrerequisites": [
+        "SoA_OrnithopterTransport"
+      ],
+      "size": "(3,6)",
+      "stuffCategories": [],
+      "workToBuild": 90000,
+      "workToMake": null
+    }
+  },
+  "slug": "ornithopter",
+  "source": {
+    "code": [
+      {
+        "path": "Source/SandsOfArrakis/Transport/SoAOrnithopter.cs",
+        "purpose": "References SoA_Ornithopter"
+      }
+    ],
+    "defs": [
+      {
+        "defName": "SoA_Ornithopter",
+        "kind": "ThingDef",
+        "path": "Defs/ThingDefs_Buildings/Ornithopter.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {
+      "Beauty": {
+        "source": "SoA_Ornithopter",
+        "value": 12
+      },
+      "Flammability": {
+        "source": "SoA_Ornithopter",
+        "value": 0.25
+      },
+      "Mass": {
+        "source": "SoA_Ornithopter",
+        "value": 900
+      },
+      "MaxHitPoints": {
+        "source": "SoA_Ornithopter",
+        "value": 1800
+      },
+      "WorkToBuild": {
+        "source": "SoA_Ornithopter",
+        "value": 90000
+      },
+      "fillPercent": {
+        "source": "SoA_Ornithopter",
+        "value": 0.5
+      },
+      "rotatable": {
+        "source": "SoA_Ornithopter",
+        "value": false
+      }
+    },
+    "resolved": {
+      "Beauty": {
+        "source": {
+          "def": "SoA_Ornithopter",
+          "type": "SoADef"
+        },
+        "value": 12
+      },
+      "Flammability": {
+        "source": {
+          "def": "SoA_Ornithopter",
+          "type": "SoADef"
+        },
+        "unit": "percent",
+        "value": 0.25
+      },
+      "Mass": {
+        "source": {
+          "def": "SoA_Ornithopter",
+          "type": "SoADef"
+        },
+        "unit": "kg",
+        "value": 900
+      },
+      "MaxHitPoints": {
+        "source": {
+          "def": "SoA_Ornithopter",
+          "type": "SoADef"
+        },
+        "unit": "hp",
+        "value": 1800
+      },
+      "SellPriceFactor": {
+        "source": {
+          "parent": "BuildingBase",
+          "type": "SoAParent"
+        },
+        "unit": "percent",
+        "value": 0.7
+      },
+      "WorkToBuild": {
+        "source": {
+          "def": "SoA_Ornithopter",
+          "type": "SoADef"
+        },
+        "unit": "work",
+        "value": 90000
+      },
+      "fillPercent": {
+        "source": {
+          "def": "SoA_Ornithopter",
+          "type": "SoADef"
+        },
+        "value": 0.5
+      },
+      "pathCost": {
+        "source": {
+          "field": "pathCost",
+          "type": "ThingDefDefault"
+        },
+        "value": 0
+      },
+      "rotatable": {
+        "source": {
+          "def": "SoA_Ornithopter",
+          "type": "SoADef"
+        },
+        "value": false
+      }
+    }
+  },
+  "subtype": null,
+  "summary": "A reusable eight-seat blade-wing aircraft carrying people and equipment between surface landing sites.",
+  "type": "building",
+  "visibility": {
+    "wiki": "public"
+  },
+  "warnings": []
+}

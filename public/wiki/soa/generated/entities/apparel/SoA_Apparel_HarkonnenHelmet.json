@@ -1,0 +1,327 @@
+{
+  "assets": {
+    "primary": {
+      "height": 64,
+      "kind": "itemIcon",
+      "repoPath": "Textures/Things/SoA/PartOne/HarkonnenHelmet/HarkonnenHelmet.png",
+      "width": 64
+    },
+    "variantGroups": {
+      "direction": {
+        "east": "Textures/Things/SoA/PartOne/HarkonnenHelmet/HarkonnenHelmet_east.png",
+        "north": "Textures/Things/SoA/PartOne/HarkonnenHelmet/HarkonnenHelmet_north.png",
+        "south": "Textures/Things/SoA/PartOne/HarkonnenHelmet/HarkonnenHelmet_south.png",
+        "west": {
+          "source": "east",
+          "transform": "mirrorX"
+        }
+      }
+    },
+    "variants": [
+      {
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/HarkonnenHelmet/HarkonnenHelmet_north.png",
+        "variant": "north",
+        "width": 128
+      },
+      {
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/HarkonnenHelmet/HarkonnenHelmet_south.png",
+        "variant": "south",
+        "width": 128
+      },
+      {
+        "height": 128,
+        "kind": "apparelSprite",
+        "repoPath": "Textures/Things/SoA/PartOne/HarkonnenHelmet/HarkonnenHelmet_east.png",
+        "variant": "east",
+        "width": 128
+      }
+    ]
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": null,
+    "playerCraftable": true,
+    "tradeable": true
+  },
+  "description": "A sealed House field helmet. Its recessed visor protects the face without providing stillsuit water recovery. Charcoal ribs and severe industrial panels identify Harkonnen service.",
+  "display": {
+    "featuredStats": [
+      "Mass",
+      "ArmorRating_Sharp",
+      "Insulation_Heat",
+      "MaxHitPoints"
+    ],
+    "preferredAsset": "south",
+    "preferredUnits": {
+      "ArmorRating_Blunt": "percent",
+      "ArmorRating_Heat": "percent",
+      "ArmorRating_Sharp": "percent",
+      "DeteriorationRate": "hpPerDay",
+      "EquipDelay": "s",
+      "Flammability": "percent",
+      "Insulation_Cold": "C",
+      "Insulation_Heat": "C",
+      "Mass": "kg",
+      "MaxHitPoints": "hp",
+      "WorkToMake": "work",
+      "stackLimit": "count"
+    },
+    "searchable": true,
+    "sectionOrder": [
+      "baseStats",
+      "armor",
+      "apparel",
+      "creation"
+    ],
+    "sectionTitles": {
+      "apparel": "Apparel",
+      "armor": "Armor",
+      "baseStats": "Base stats",
+      "creation": "Creation"
+    }
+  },
+  "id": "SoA_Apparel_HarkonnenHelmet",
+  "name": "Harkonnen field helmet",
+  "notes": [
+    "Inherits from parent Def 'ApparelBase'.",
+    "Vanilla parent 'ApparelBase' player-facing stats use the bounded Core XML table checked against RimWorld 1.7.5021 rev1365; non-XML defaults remain cached fallbacks."
+  ],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [
+      "ElectricTailoringBench",
+      "HandTailoringBench"
+    ],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [],
+    "relatedMechanics": [],
+    "research": [
+      "SoA_CombatDoctrine"
+    ],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.1.0",
+  "sections": {
+    "apparel": {
+      "bodyPartGroups": [
+        "FullHead"
+      ],
+      "layers": [
+        "Overhead"
+      ],
+      "tags": [
+        "SoA_Harkonnen"
+      ],
+      "wornGraphicPath": "Things/SoA/PartOne/HarkonnenHelmet/HarkonnenHelmet"
+    },
+    "armor": {
+      "ArmorRating_Blunt": 0.2,
+      "ArmorRating_Heat": 0.3,
+      "ArmorRating_Sharp": 0.45,
+      "Insulation_Cold": 8,
+      "Insulation_Heat": 12
+    },
+    "creation": {
+      "costList": {
+        "Cloth": 25,
+        "Steel": 25
+      },
+      "costStuffCount": null,
+      "defaultStuff": null,
+      "recipeUsers": [
+        "ElectricTailoringBench",
+        "HandTailoringBench"
+      ],
+      "researchPrerequisite": "SoA_CombatDoctrine",
+      "skillRequirements": {
+        "Crafting": 6
+      },
+      "stuffCategories": [],
+      "workToBuild": null,
+      "workToMake": 7500
+    }
+  },
+  "slug": "harkonnen-field-helmet",
+  "source": {
+    "code": [],
+    "defs": [
+      {
+        "defName": "SoA_Apparel_HarkonnenHelmet",
+        "kind": "ThingDef",
+        "path": "Defs/ThingDefs_Apparel/PartOneHouses.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {
+      "ArmorRating_Blunt": {
+        "source": "SoA_Apparel_HarkonnenHelmet",
+        "value": 0.2
+      },
+      "ArmorRating_Heat": {
+        "source": "SoA_Apparel_HarkonnenHelmet",
+        "value": 0.3
+      },
+      "ArmorRating_Sharp": {
+        "source": "SoA_Apparel_HarkonnenHelmet",
+        "value": 0.45
+      },
+      "EquipDelay": {
+        "source": "SoA_Apparel_HarkonnenHelmet",
+        "value": 1.5
+      },
+      "Flammability": {
+        "source": "SoA_Apparel_HarkonnenHelmet",
+        "value": 0.3
+      },
+      "Insulation_Cold": {
+        "source": "SoA_Apparel_HarkonnenHelmet",
+        "value": 8
+      },
+      "Insulation_Heat": {
+        "source": "SoA_Apparel_HarkonnenHelmet",
+        "value": 12
+      },
+      "Mass": {
+        "source": "SoA_Apparel_HarkonnenHelmet",
+        "value": 1.5
+      },
+      "MaxHitPoints": {
+        "source": "SoA_Apparel_HarkonnenHelmet",
+        "value": 150
+      },
+      "WorkToMake": {
+        "source": "SoA_Apparel_HarkonnenHelmet",
+        "value": 7500
+      }
+    },
+    "resolved": {
+      "ArmorRating_Blunt": {
+        "source": {
+          "def": "SoA_Apparel_HarkonnenHelmet",
+          "type": "SoADef"
+        },
+        "unit": "percent",
+        "value": 0.2
+      },
+      "ArmorRating_Heat": {
+        "source": {
+          "def": "SoA_Apparel_HarkonnenHelmet",
+          "type": "SoADef"
+        },
+        "unit": "percent",
+        "value": 0.3
+      },
+      "ArmorRating_Sharp": {
+        "source": {
+          "def": "SoA_Apparel_HarkonnenHelmet",
+          "type": "SoADef"
+        },
+        "unit": "percent",
+        "value": 0.45
+      },
+      "Beauty": {
+        "source": {
+          "parent": "ApparelNoQualityBase",
+          "type": "CoreParent"
+        },
+        "value": -3
+      },
+      "DeteriorationRate": {
+        "source": {
+          "parent": "ApparelNoQualityBase",
+          "type": "CoreParent"
+        },
+        "unit": "hpPerDay",
+        "value": 2
+      },
+      "EquipDelay": {
+        "source": {
+          "def": "SoA_Apparel_HarkonnenHelmet",
+          "type": "SoADef"
+        },
+        "unit": "s",
+        "value": 1.5
+      },
+      "Flammability": {
+        "source": {
+          "def": "SoA_Apparel_HarkonnenHelmet",
+          "type": "SoADef"
+        },
+        "unit": "percent",
+        "value": 0.3
+      },
+      "Insulation_Cold": {
+        "source": {
+          "def": "SoA_Apparel_HarkonnenHelmet",
+          "type": "SoADef"
+        },
+        "unit": "C",
+        "value": 8
+      },
+      "Insulation_Heat": {
+        "source": {
+          "def": "SoA_Apparel_HarkonnenHelmet",
+          "type": "SoADef"
+        },
+        "unit": "C",
+        "value": 12
+      },
+      "Mass": {
+        "source": {
+          "def": "SoA_Apparel_HarkonnenHelmet",
+          "type": "SoADef"
+        },
+        "unit": "kg",
+        "value": 1.5
+      },
+      "MaxHitPoints": {
+        "source": {
+          "def": "SoA_Apparel_HarkonnenHelmet",
+          "type": "SoADef"
+        },
+        "unit": "hp",
+        "value": 150
+      },
+      "WorkToMake": {
+        "source": {
+          "def": "SoA_Apparel_HarkonnenHelmet",
+          "type": "SoADef"
+        },
+        "unit": "work",
+        "value": 7500
+      },
+      "stackLimit": {
+        "source": {
+          "field": "stackLimit",
+          "type": "ThingDefDefault"
+        },
+        "unit": "count",
+        "value": 1
+      },
+      "tradeability": {
+        "source": {
+          "field": "tradeability",
+          "type": "ThingDefDefault"
+        },
+        "value": "All"
+      }
+    }
+  },
+  "subtype": null,
+  "summary": "",
+  "type": "apparel",
+  "visibility": {
+    "wiki": "public"
+  },
+  "warnings": []
+}

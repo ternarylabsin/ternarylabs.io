@@ -1,0 +1,135 @@
+{
+  "assets": {
+    "primary": null,
+    "variantGroups": {},
+    "variants": []
+  },
+  "availability": {
+    "naturallySpawning": null,
+    "playerBuildable": null,
+    "playerCraftable": null,
+    "tradeable": null
+  },
+  "description": "",
+  "display": {
+    "featuredStats": [
+      "combatPower"
+    ],
+    "preferredAsset": null,
+    "preferredUnits": {},
+    "searchable": true,
+    "sectionOrder": [
+      "baseStats",
+      "pawn"
+    ],
+    "sectionTitles": {
+      "baseStats": "Base stats",
+      "pawn": "Pawn"
+    }
+  },
+  "id": "SoA_HarkonnenSoldier",
+  "name": "Harkonnen soldier",
+  "notes": [
+    "Inherits from parent Def 'MercenaryEliteBase'."
+  ],
+  "relationships": {
+    "builds": [],
+    "craftedAt": [],
+    "drops": [],
+    "harvests": [],
+    "recipes": [],
+    "relatedEntities": [
+      "SoA_Apparel_HarkonnenArmor",
+      "SoA_Apparel_HarkonnenHelmet",
+      "SoA_Apparel_HarkonnenMantle",
+      "SoA_Apparel_HarkonnenUniform",
+      "SoA_Gun_Lasgun",
+      "SoA_Gun_RicheseDartLauncher",
+      "SoA_Harkonnen",
+      "SoA_Weapon_ImperialBlade"
+    ],
+    "relatedMechanics": [
+      "mechanic.sandwalking"
+    ],
+    "research": [],
+    "spawnsIn": [],
+    "usedBy": []
+  },
+  "schemaVersion": "1.1.0",
+  "sections": {
+    "pawn": {
+      "apparelMoney": {
+        "max": 0,
+        "min": 0
+      },
+      "apparelRequired": [
+        "SoA_Apparel_HarkonnenArmor",
+        "SoA_Apparel_HarkonnenHelmet",
+        "SoA_Apparel_HarkonnenUniform"
+      ],
+      "apparelTags": [
+        "SoA_Harkonnen"
+      ],
+      "combatPower": 110,
+      "defaultFactionDef": "SoA_Harkonnen",
+      "initialResistanceRange": {
+        "max": 28,
+        "min": 18
+      },
+      "initialWillRange": {
+        "max": 5,
+        "min": 3
+      },
+      "isFighter": true,
+      "race": "Human",
+      "trader": false,
+      "weaponMoney": {
+        "max": 1400,
+        "min": 900
+      },
+      "weaponTags": [
+        "SoA_ImperialMelee",
+        "SoA_ImperialRanged"
+      ]
+    }
+  },
+  "slug": "harkonnen-soldier",
+  "source": {
+    "code": [],
+    "defs": [
+      {
+        "defName": "SoA_HarkonnenSoldier",
+        "kind": "PawnKindDef",
+        "path": "Defs/PawnKindDefs/PartOneHouses.xml"
+      }
+    ],
+    "patches": []
+  },
+  "stats": {
+    "derived": {},
+    "raw": {
+      "combatPower": {
+        "source": "SoA_HarkonnenSoldier",
+        "value": 110
+      }
+    },
+    "resolved": {
+      "combatPower": {
+        "source": {
+          "def": "SoA_HarkonnenSoldier",
+          "type": "SoADef"
+        },
+        "value": 110
+      }
+    }
+  },
+  "subtype": null,
+  "summary": "",
+  "type": "pawn",
+  "visibility": {
+    "wiki": "public"
+  },
+  "warnings": [
+    "Vanilla parent 'MercenaryEliteBase' is not in the bounded Core resolver; inherited stats may be incomplete."
+  ]
+}

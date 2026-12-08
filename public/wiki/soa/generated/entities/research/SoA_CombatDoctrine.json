@@ -37,6 +37,10 @@
     "relatedEntities": [
       "Apparel_PlateArmor",
       "Apparel_SimpleHelmet",
+      "SoA_Apparel_AtreidesArmor",
+      "SoA_Apparel_AtreidesHelmet",
+      "SoA_Apparel_HarkonnenArmor",
+      "SoA_Apparel_HarkonnenHelmet",
       "SoA_Gun_Flamethrower",
       "SoA_Gun_JabalSpitdart",
       "SoA_Gun_RicheseDartLauncher"
