@@ -4446,6 +4446,15 @@
       "type": "building",
       "visibility": "public"
     },
+    "SoA_RoyaltySupport": {
+      "inCatalog": false,
+      "name": "Royalty",
+      "path": "entities/other/SoA_RoyaltySupport.json",
+      "searchable": false,
+      "slug": "royalty",
+      "type": "other",
+      "visibility": "technical"
+    },
     "SoA_SandTerrapin": {
       "inCatalog": true,
       "name": "sand terrapin",
