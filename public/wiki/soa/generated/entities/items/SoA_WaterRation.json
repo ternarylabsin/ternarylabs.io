@@ -15,7 +15,7 @@
     "playerCraftable": null,
     "tradeable": true
   },
-  "description": "A water ration is the form in which the sietch stores and carries its drinking supply. Collectors, reclamation and wild harvests add physical rations to the stores; drinking and irrigation remove them.\n\nKeep reserves near occupied rooms and take them on expeditions. A well-stocked cistern helps only when someone can reach it or haul its contents.",
+  "description": "A water ration is the form in which the sietch stores and carries its drinking supply. Collectors, reclamation and wild harvests add physical rations to the stores; drinking and irrigation remove them.\n\nKeep reserves near occupied rooms and take them on expeditions. A well-stocked cistern helps only when someone can reach it or haul its contents.\n\nA sealed ration in ordinary storage is ready for use: thirsty pawns collect it automatically, and caregivers can deliver it. Sealed packaging does not mean the item is locked. Only rations loaded into an emergency reserve need the player’s release command before they can be used.",
   "display": {
     "featuredStats": [
       "stackLimit",
@@ -100,7 +100,7 @@
       "preferability": "NeverForNutrition"
     },
     "logistics": {
-      "body": "Cisterns provide compact water-only storage protected from deterioration. Colonists still haul and drink the sealed items. Distribute reserves so that a blocked doorway or an exposed hauling route does not cut off an entire occupied area."
+      "body": "Cisterns provide compact water-only storage protected from deterioration. Colonists still haul and drink the sealed items. Distribute reserves so that a blocked doorway or an exposed hauling route does not cut off an entire occupied area.\n\nRations in ordinary storage remain available for drinking and care. An emergency reserve deliberately withholds its loaded contents until released; keep the daily supply outside that optional cabinet."
     },
     "overview": {
       "body": "Rations supply the separate water need of colonists and supported Arrakis animals. They are also used by irrigated growers and water-fed coolers, creating demand beyond the number of thirsty mouths."
