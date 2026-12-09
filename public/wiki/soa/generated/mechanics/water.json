@@ -14,9 +14,11 @@
     "sectionOrder": [
       "overview",
       "need",
+      "patientCare",
       "environment",
       "retention",
       "production",
+      "shortages",
       "textileIrrigation",
       "poweredGrowing",
       "visitors",
@@ -24,20 +26,24 @@
       "captiveCare",
       "funerary",
       "handheldReclamation",
-      "reserve"
+      "reserve",
+      "compatibility"
     ],
     "sectionTitles": {
       "captiveCare": "Water for captives",
       "caravan-water": "Provisioning a caravan",
+      "compatibility": "Other water systems",
       "environment": "Heat and shelter",
       "funerary": "Reclamation and the dead",
       "handheldReclamation": "The last water of a journey",
-      "need": "When the stores are out of reach",
+      "need": "Thirst and ordinary drinking",
       "overview": "The water that reaches a person",
+      "patientCare": "Water at the sickbed",
       "poweredGrowing": "Irrigation under a roof",
       "production": "Collectors and cisterns",
       "reserve": "The water held back",
       "retention": "Stillsuits and reclamation seals",
+      "shortages": "Reading a dwindling supply",
       "textileIrrigation": "The water cost of cloth",
       "visitors": "Guests and passing caravans"
     }
@@ -62,14 +68,19 @@
   "schemaVersion": "1.2.0",
   "sections": [
     {
-      "body": "A ration beneath a windtrap is only the beginning of a drink. Someone must carry it into shelter, keep it accessible and take it out again when a caravan leaves. A sietch’s water discipline lives in those ordinary journeys between collector, store and person.\n\nColonists and Arrakis livestock need water separately from food. Windtraps, condensers and rare wild harvests supply physical rations; a full pantry cannot take their place. Prison rooms and sickbeds need a route into that same supply.",
+      "body": "A ration beneath a windtrap is only the beginning of a drink. Someone must carry it into shelter, keep it accessible and take it out again when a caravan leaves. A sietch’s water discipline lives in those ordinary journeys between collector, store and person.\n\nColonists and Arrakis livestock need water separately from food. Windtraps, condensers and rare wild harvests supply physical rations; a full pantry cannot take their place. Prison rooms and sickbeds need a route into that same supply.\n\nOrdinary drinking is automatic. Keep water rations in reachable, allowed storage and let thirsty pawns collect them. A cistern is storage for those same rations; building another cistern adds room for supplies, not another source of water.",
       "id": "overview",
       "title": "The water that reaches a person"
     },
     {
-      "body": "People begin at 90% hydration. Before clothing, heat and exposure change their demand, they lose 70 percentage points per day. Thirst and dehydration begin below 30%; below 15%, the need is desperate. Drinking restores hydration and reduces dehydration, which can otherwise become fatal.\n\nThe Dangerously thirsty warning points to colonists, rescued guests and prisoners below 15% on loaded maps, including drafted defenders. It clears once they recover to that threshold. It can reveal a supply failure, but it cannot carry the water: allowed rations, reachable stores, permitted areas and forced orders still matter. Caravans and animals need separate attention.\n\nA doctor can bring one physical ration to an incapacitated colonist or rescued guest resting in a colony bed. The guest must actually be hosted by the colony; passing visitors do not gain free access to its stores. Captives depend on wardens. In each case, the water must exist and the caregiver must be able to reach it.",
+      "body": "People begin at 90% hydration. Before clothing, heat and exposure change their demand, they lose 70 percentage points per day. Thirst and dehydration begin below 30%; below 15%, the need is desperate. One water ration restores 45 percentage points of hydration. Drinking reduces dehydration, which can otherwise become fatal.\n\nA mobile colonist normally fetches an accessible ration when thirsty. Drinking does not require permission for each ration. A pawn on ordinary bed rest can get up to drink; drafted pawns and explicit player orders can prevent that response. Keep the supply reachable within permitted areas and check forbidden items and reservations if drinking stops.",
       "id": "need",
-      "title": "When the stores are out of reach"
+      "title": "Thirst and ordinary drinking"
+    },
+    {
+      "body": "Incapacitated colonists and rescued guests depend on a caregiver. With Doctor work enabled, an available capable doctor brings one accessible water ration to a thirsty, downed patient in a colony-owned bed and helps them drink it. The ration is consumed by that care; assigning a doctor does not create water.\n\nRescue a patient lying on the ground to a bed first. A rescued guest must be hosted by the colony; passing visitors do not gain access to colony stores. Mobile colonists can normally fetch their own water during bed rest. Prisoners use Warden care, described below.\n\nKeep rations available near the infirmary, allow the items and provide a safe route for caregivers. Water locked in an emergency reserve must be released before a doctor or warden can deliver it.",
+      "id": "patientCare",
+      "title": "Water at the sickbed"
     },
     {
       "body": "Desert work consumes water faster than rest in a cool room. The thirst multiplier rises to 1.15 at 20°C, 1.55 at 32°C and 2.1 at 42°C; below freezing it falls to 0.8. Being unroofed adds a further multiplier of 1.12.\n\nA sheltered work area and a cooler room reduce demand before another ration is spent. Plan exposed hauling and spice work with the heat of the day in mind.",
@@ -82,9 +93,14 @@
       "title": "Stillsuits and reclamation seals"
     },
     {
-      "body": "Windtraps provide the settlement’s regular supply, drawing moisture from exposed air. Give their intakes open sky and room around nearby walls. A personal condenser is portable emergency equipment for open ground; it stops collecting while carried or enclosed. Rare dew bladders offer a single ration when harvested.\n\nA deep-vent plant condenses a much larger flow where a steam vent can be capped, while also supplying electricity. Such sites are scarce. Cisterns hold sealed rations and protect them from deterioration; colonists still haul and drink those rations as physical supplies.",
+      "body": "Windtraps provide the settlement’s regular supply, drawing moisture from exposed air. Give their intakes open sky and room around nearby walls. A personal condenser is portable emergency equipment for open ground; it stops collecting while carried or enclosed. Rare dew bladders offer a single ration when harvested.\n\nA deep-vent plant condenses a much larger flow where a steam vent can be capped, while also supplying electricity. Such sites are scarce. Cisterns hold sealed rations and protect them from deterioration; colonists still haul and drink those rations as physical supplies.\n\nRations in a cistern or ordinary stockpile remain available for automatic drinking and caregiver delivery. Multiple cisterns are a valid way to spread supplies near bedrooms, work areas and the infirmary. Their contents are not held back for emergencies.",
       "id": "production",
       "title": "Collectors and cisterns"
+    },
+    {
+      "body": "A full cistern buys time, but collection must eventually cover everything the settlement spends. Drinking, irrigated crops, water-fed cooling, field dressings and spice coffee draw from the same physical supply. Hot exposed work increases drinking demand; stillsuit retention reduces it. Check actual output and stored rations as the colony grows.\n\nThe Dangerously thirsty alert identifies colonists, rescued guests and prisoners below 15% hydration on loaded maps. Click it to find affected pawns, then check accessible rations, permitted areas, current orders and caregiver availability. It clears when the affected pawns recover to the danger threshold. Animals and caravans need separate attention.\n\nThis is a warning about people already in danger. The current alpha has no colony-wide warning that compares daily water use with production and low stock. Do not wait for the thirst alert to check supply. Inspect collectors for power, open intakes and blocked output; check irrigation, cooling and crafting demand, and release any sealed reserve you intend to use. More storage helps keep a buffer, but does not correct a continuing production shortfall.",
+      "id": "shortages",
+      "title": "Reading a dwindling supply"
     },
     {
       "body": "Fiber cultivation draws from the same reserves as food. A mature four-cell bed of sietch fiber yields 32 coarse fibers and consumes two water rations over a complete growth cycle. Weaving eight fibers produces six Cloth, so a full bed can supply 24 Cloth.\n\nA passive sietch cooler needs 20 Cloth for its pads when built; later cooling uses water. Growing fiber therefore trades planting space and irrigation for useful equipment. Its three growth days describe ideal growing time: darkness, temperature, water shortages and labor can extend the calendar. Wild windcup is a small supplementary source.",
@@ -122,9 +138,14 @@
       "title": "The last water of a journey"
     },
     {
-      "body": "A watermaster may seal thirty physical rations in an emergency reserve, setting them apart from everyday drinking. The cabinet creates no water. Release up to five rations when the colony needs them; releasing turns automatic refilling off, so a hauler cannot immediately seal the same water away again. Restore refilling after the shortage passes.\n\nAn emergency reserve is different from an ordinary cistern or stockpile: the sealed contents cannot quench thirst until released. Field dressings and spice coffee also spend physical water, so their bills compete with drinking, irrigation and cooling.",
+      "body": "An emergency reserve is an optional one-cell cabinet for deliberately setting water aside. Haulers fill it with up to thirty existing rations. It begins empty, needs no power and does not collect or purify water. Ordinary drinking and patient care cannot use its contents while they remain sealed.\n\nChoose Release water to place up to five rations on a clear nearby cell. Those rations become ordinary supplies again. Releasing switches automatic refilling off so haulers do not immediately seal the same water away. Enable refilling again when you want to rebuild the stash. A blocked release spends nothing; deconstruction returns the stored water.\n\nA second cistern provides more everyday storage; the cabinet adds deliberate withholding, not extra production or a more efficient drink. It is not required for a functioning water supply. If both stores should remain available to pawns, use ordinary storage.\n\nThe cabinet does not open automatically when supplies run out or someone becomes dehydrated. Keep daily drinking water outside it and release the reserve when needed. Setting water aside buys time during an interruption; it cannot sustain a colony that consistently spends more than it produces.",
       "id": "reserve",
       "title": "The water held back"
+    },
+    {
+      "body": "Dubs Bad Hygiene is not currently integrated with Sands of Arrakis. Its water network and optional thirst system do not share a supported water supply or hydration rule with SoA. Running them together is unsupported and is not recommended for this alpha.\n\nTurning off Dubs thirst alone does not establish compatibility for plumbing, sanitation, irrigation or water balance. Use the supported Core, Harmony and SoA test profile when checking these mechanics; an optional integration remains work to investigate.",
+      "id": "compatibility",
+      "title": "Other water systems"
     }
   ],
   "slug": "water",

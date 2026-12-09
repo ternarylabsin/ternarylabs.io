@@ -51,7 +51,7 @@
     "playerCraftable": null,
     "tradeable": null
   },
-  "description": "Specialized water storage. Sealed rations remain ordinary map items on these cells, so colonists haul and drink them with the same jobs used for ground piles. Compact, water-only, and protected from deterioration.",
+  "description": "A cistern gathers the settlement’s water rations into sheltered storage. It protects the items from deterioration; colonists still haul and drink them as physical supplies. Thirsty mobile pawns fetch accessible rations automatically, and caregivers can take them to patients. No release command is needed.\n\nPlace cisterns near occupied rooms and keep their contents allowed and reachable. Building more than one provides additional storage and shorter supply routes, but does not produce water.\n\nAn emergency water reserve serves a different choice: deliberately withholding a small stash until the player releases it. Use ordinary cisterns or stockpiles when all stored water should remain available for daily use.",
   "display": {
     "featuredStats": [
       "MaxHitPoints",
@@ -245,7 +245,7 @@
     }
   },
   "subtype": null,
-  "summary": "",
+  "summary": "Compact water-only storage that keeps rations available for ordinary drinking and patient care.",
   "type": "building",
   "visibility": {
     "wiki": "public"
