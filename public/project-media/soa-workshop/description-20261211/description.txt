@@ -12,7 +12,7 @@ Choose your beginning.
 
 [b]Fremen Sietch:[/b] build a water economy and workshops toward recognition of your refuge.
 [b]Established Mountain Sietch:[/b] six colonists inherit chambers, workshops and gardens in natural terrain. Choose a mountainous tile; upkeep and defence still matter.
-[b]Sardaukar Expedition:[/b] build around a grounded transport with quarters, galley, cultivation and condensers. 
+[b]Sardaukar Expedition:[/b] build around a grounded transport with quarters, galley, cultivation and condensers.
 [b]Stranded Sardaukar Patrol:[/b] three survivors, limited supplies and portable condensers. Find shelter and water.
 
 [img]https://ternarylabs.io/s/a/3.png[/img]
@@ -134,6 +134,6 @@ Flight combat, ground vehicles, worm riding and off-world travel remain outside 
 [url=https://ternarylabs.io/#/sandsofarrakiswiki][b]Visit the SoA Wiki[/b][/url] for the full catalogue, recipes and mechanics.
 
 [b]Feedback:[/b] use [url=https://steamcommunity.com/sharedfiles/filedetails/discussions/3836468887]Workshop discussions[/url] or comments. Include versions, scenario, mods, steps and expected/actual behaviour. KNOWN_ISSUES.md is in the installed mod folder.
-[b]Images:[/b] actual mod assets and their original source masters; staged in-game captures with the HUD hidden. Items are scaled independently; materials and colours vary in play. 
-By Ternary Labs + Codex / Justin’s Garage. 
+[b]Images:[/b] actual mod assets and their original source masters; staged in-game captures with the HUD hidden. Items are scaled independently; materials and colours vary in play.
+By Ternary Labs + Codex / Justin’s Garage.
 Unofficial fan project; not affiliated with or endorsed by the Dune rights holders or Ludeon Studios.
