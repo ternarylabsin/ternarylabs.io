@@ -1,0 +1,165 @@
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/00-cover.jpg[/img]
+
+Build a home on Arrakis. Collect water from the desert air, grow food beneath the rock, and send your people out to bring back spice. Equip them with stillsuits, blades and shields. Establish a Fremen sietch or serve the Imperium from a landed transport, then earn a place among the settlements and powers that share the desert.
+
+[b]Public alpha • RimWorld 1.6 / 1.7 • Requires Harmony[/b]
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/01-banner.png[/img]
+
+Begin with a few survivors and portable water collectors, or take responsibility for a settlement that is already built. Each start gives you different people, supplies and problems to work with.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/01-scene.jpg[/img]
+
+[b]Fremen Sietch.[/b] Establish your own refuge. Build up water collection and workshops, trade with your neighbours, and work toward a charter for your sietch.
+
+[b]Established Mountain Sietch.[/b] Six colonists inherit rooms, workshops and gardens carved into natural terrain. Choose a mountainous tile. There is shelter waiting for them, but someone still has to tend the crops, maintain the equipment and defend the entrance.
+
+[b]Sardaukar Expedition.[/b] Settle around a grounded Imperial transport with bunks, a galley, cultivation and powered condensers. Develop the outpost and take on supply duties for the Imperium.
+
+[b]Stranded Sardaukar Patrol.[/b] Keep three survivors alive with limited supplies and portable condensers. Find a place to shelter before building anything grander.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/02-banner.png[/img]
+
+Build windtraps to collect moisture, carry water rations into the field, and keep a reserve for the days when demand overtakes collection. Heat increases thirst. Wounded colonists need a caregiver to bring them water. A caravan needs enough to get home.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/02-showcase.png[/img]
+
+Start with personal condensers and expand into settlement equipment. Imperial powered condensers offer another route, tied to the outpost’s power supply. Cisterns and emergency reserves help manage what you have collected.
+
+Stillsuits recover moisture that their wearers would otherwise lose. A damaged suit does less for its wearer, so a long expedition begins with checking equipment as well as packing supplies. Set aside rations in an emergency reserve and release them when the colony needs them. The reserve starts empty and produces no water of its own.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/03-banner.png[/img]
+
+Carve out sleeping rooms, set a table near the cooking station, and give your workers somewhere to put their tools. Furnish the sietch with sleeping frames, archive cabinets, supply racks and glowglobes. Its rooms still have to serve the people who live in them.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/03-showcase.png[/img]
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/03-scene.jpg[/img]
+
+A firepit provides a place to cook. A practice dummy offers recreation and basic melee training for less-experienced, non-pacifist colonists; it does not provide unlimited expert training. As the settlement grows, make room for medical care, recreation and the stores that keep everyone fed.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/04-banner.png[/img]
+
+Turn a landed transport into an Imperial foothold. Connect condensers to the power supply, feed the crew from a field galley, and grow crops in irrigated planters. Bunks, reserve power cells and a control station give the expedition a home to work from.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/04-showcase.png[/img]
+
+Expand the outpost as your research and supplies allow. More equipment means more capacity to support people, but its water and power still have to hold up through daily use. The expedition transport stays on the ground; build an ornithopter when you are ready to fly.
+
+Imperial foundations cost 12 steel and 8 sandstone blocks per tile. Build the foundation and supporting infrastructure before expanding the outpost.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/05-banner.png[/img]
+
+Grow pundi rice and Fremen wheat in reclaimed planting beds. Preserve part of the harvest as dried staples, keep desert medicinals on hand, and turn some of the grain into a warm drink after work.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/05-showcase.png[/img]
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/05-recipe.png[/img]
+
+Spice coffee is brewed from Fremen wheat, a water ration and raw spice. Colonists drink it for recreation and a small mood benefit. The melange still counts toward their exposure, so a daily comfort can become a habit. Coffee is not a meal or an emergency water ration.
+
+Cloth and water also make field dressings. They give a settlement a local source of basic medicine, though a badly injured colonist will still benefit from better supplies and a skilled doctor.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/06-banner.png[/img]
+
+Grow fiber, harvest it, and weave it into cloth at a tailoring bench. Use that cloth for clothing, medical supplies and equipment. Build stonecutting, metalworking and component workshops as research opens up more of the colony’s industry.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/06-showcase.png[/img]
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/06-production-chain.png[/img]
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/06-recipe.png[/img]
+
+Bring damaged, unworn clothing to a maintenance loom. A crafter uses desert plant fiber to repair eligible garments, including stillsuits. Weapons, shields and heavy armour are excluded. Keeping a suit in service still takes materials and crafting time.
+
+Choose how to power the expanding settlement with sun-cells and arrays, small and large sand turbines, vent plants and fusion equipment. Workshops, cultivation and Imperial water collectors all compete for the infrastructure you can afford to build.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/07-banner.png[/img]
+
+Send workers out to gather spice, bring it back for processing, and decide what to keep. Refine melange for your colonists or pack a shipment for trade. Spice use brings benefits, exposure and dependence; selling it means getting the cargo to its buyer.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/07-showcase.png[/img]
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/07-recipe.png[/img]
+
+Wrap thirty raw spice in cloth to make a sealed bale. The packed cargo is lighter, leaving more carrying capacity for the rest of the journey. Unpack it before refining, cooking or completing a raw-spice delivery.
+
+A harvester’s tool harness speeds up mining and plant work, but slows movement and occupies the same belt slot as a shield. Choose what the worker needs for the trip you are sending them on. Solari and cargo remain physical goods.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/08-banner.png[/img]
+
+Fit your people with stillsuits, headwraps and reclamation masks before sending them into the heat. Equip Sardaukar with field armour and helmets, or dress a smuggler in an expedition coat. Clothing gives each group a recognisable appearance as well as a job to do.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/08-showcase.png[/img]
+
+Check a stillsuit’s condition before a long journey. Its quality and remaining condition affect its water recovery. Armour protects against injury, while water conservation and shield protection depend on the equipment the pawn is actually wearing.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/09-banner.png[/img]
+
+House Atreides and House Harkonnen arrive with their own duty uniforms, field armour, helmets and court mantles. Their banners and furnishings carry the same colours into a settlement. Meet House equipment traders and encounter characters with House biographies.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/09-showcase.png[/img]
+
+Arrakis is also home to Fremen sietches, Imperial forces, Landsraad interests, CHOAM, smugglers, basin communities and spice raiders. Settlements include local water supplies. Trade and supply work connect your colony to the people around it. Missing Houses can be added through SoA settings. Generated councils and concessions are SoA interpretations.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/10-banner.png[/img]
+
+A shield changes how you attack its wearer. Fast impacts drain the field and postpone its recharge. Keep the pressure on, or close with a skilled melee fighter who can attempt a deliberate slow-blade strike.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/10-showcase.png[/img]
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/10-scene.jpg[/img]
+
+Civilian, standard and reinforced Holtzman belts offer different shield reserves and progression choices. Enable a belt to let its field rise in combat. Equipment alone does not make its wearer an expert with a blade.
+
+Choose between crysknives, field blades, maula pistols, lasguns and specialised dart weapons. Drillshot darts lodge in an active field before penetrating after a delay. Ordinary fast darts are stopped by the shield.
+
+Shield wearers can shoot: their fields lower while aiming, firing and recovering, then return when combat continues. Give a defender time to disengage and the field can recharge. Heat, explosions and EMP remain dangerous. Lasgun contact can overload a shield in a local blast, while a fuel-spray flamethrower brings fire into close combat. The flamethrower includes startup and cutoff audio.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/11-banner.png[/img]
+
+Build an eight-seat ornithopter and load it with a colonist pilot, passengers and cargo. Fly between surface tiles or move it locally, then land and use it again. Keep the landing area clear and pack fuel for the return journey.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/11-showcase.png[/img]
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/11-scene.jpg[/img]
+
+Find the ornithopter under Architect > Vehicles. Use the native loading controls, a colonist pilot, chemfuel and a clear 13 by 9 landing pad. Local repositioning costs 8 fuel; servicing damage requires Construction 8. Animated blades, folding landing gear and audio accompany flight. No Odyssey DLC is required.
+
+On foot, watch for wormsign and keep the nearest rock in mind. Thumpers let you draw a Maker’s attention; exposed sand can put a worker or expedition in danger. Muad’Dib, kulon and sand terrapins inhabit the desert alongside the much larger creatures beneath it.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/12-banner.png[/img]
+
+Build toward a recognised Fremen sietch or a permanent Imperial commission. Research, supplies and caravan deliveries carry the settlement toward those goals, and play continues after you earn them.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/12-showcase.png[/img]
+
+[b]Fremen charter.[/b] Request consignments through a powered communications console. Deliver shipments and research industrial spice processing to open a charter petition, then fulfil its delivery.
+
+[b]Imperial commission.[/b] Accept supply duties and develop modular fabrication. Rewards return with the caravan, and failed duties cost goodwill. You can also choose to develop the outpost without taking on Imperial service.
+
+Fremen and Imperial research follow distinct branches. Engineering dossiers and foreign technical integration open routes into the other tradition’s equipment; the research itself still needs to be done.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/13-banner.png[/img]
+
+Sands of Arrakis is in public alpha for Windows x64 and RimWorld 1.6 / 1.7 unstable. It requires Core and Harmony. Check the package notes for the exact supported game build. The package includes a separate assembly for each supported version.
+
+[b]Load order:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url] → Core → Sands of Arrakis. For the supported alpha setup, disable DLC and other mods, enable one copy of SoA, and start a new SoA colony. Back up saves before updating.
+
+Water, industry, combat, transport and campaign progression are playable. Long-campaign balance and presentation are still being tested. Broad DLC and third-party mod compatibility, including Combat Extended, is not certified. Native work, social and medical systems remain part of colony life.
+
+Ornithopter passenger and cargo flight is included without Odyssey. Flight combat, ground vehicles, worm riding and off-world travel remain outside this alpha. Updates do not rebuild existing bases.
+
+[img]https://ternarylabs.io/project-media/soa-workshop/description-20261211/14-banner.png[/img]
+
+Sands of Arrakis is being built around the work of running a desert colony: collecting and carrying water, growing supplies, maintaining equipment, and getting a caravan home. The catalogue above shows equipment and buildings from the mod, alongside staged captures of them in RimWorld.
+
+[b]Field guide:[/b] [url=https://ternarylabs.io/#/sandsofarrakiswiki]Read the Sands of Arrakis Wiki[/url] for recipes, equipment and mechanics. Release changes are recorded in the Workshop change notes.
+
+[b]Report a problem:[/b] Use [url=https://steamcommunity.com/sharedfiles/filedetails/discussions/3836468887]Workshop discussions[/url] or comments. Include the game and mod versions, scenario, other enabled mods, what happened and how to reproduce it. KNOWN_ISSUES.md is in the installed mod folder.
+
+[b]Images:[/b] Labelled sheets use actual mod assets and their original source artwork. Small inventory icons are replaced by their larger source masters where available. Gameplay images are staged in-game captures with the HUD hidden. Items are displayed independently for readability; materials, colours and relative scale can differ in play. This is work in progress.
+
+Sands of Arrakis by Ternary Labs + Codex, published through Justin’s Garage. Thank you to everyone testing colonies and sending bug reports.
+
+Unofficial fan-made project. Not affiliated with or endorsed by the Dune rights holders or Ludeon Studios.
