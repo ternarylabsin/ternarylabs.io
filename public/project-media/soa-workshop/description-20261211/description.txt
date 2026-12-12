@@ -1,138 +1,76 @@
 [img]https://ternarylabs.io/s/a/0.jpg[/img]
-
 Build a home on Arrakis. Collect water, grow food and risk your people for spice. Establish a Fremen refuge or Imperial foothold, then earn your place among the powers of the desert.
-
 [b]Public alpha • RimWorld 1.6 / 1.7 • Requires Harmony[/b]
-
 [img]https://ternarylabs.io/s/a/1.png[/img]
-
 Choose your beginning.
-
 [img]https://ternarylabs.io/s/a/2.jpg[/img]
-
 [b]Fremen Sietch:[/b] build a water economy and workshops toward recognition of your refuge.
 [b]Established Mountain Sietch:[/b] six colonists inherit chambers, workshops and gardens in natural terrain. Choose a mountainous tile; upkeep and defence still matter.
 [b]Sardaukar Expedition:[/b] build around a grounded transport with quarters, galley, cultivation and condensers.
 [b]Stranded Sardaukar Patrol:[/b] three survivors, limited supplies and portable condensers. Find shelter and water.
-
 [img]https://ternarylabs.io/s/a/3.png[/img]
-
 Every ration comes from somewhere. Heat, damage and wounded colonists drain reserves. Collect moisture with windtraps, portable condensers and powered Imperial equipment.
-
 [img]https://ternarylabs.io/s/a/4.png[/img]
-
 Stillsuits conserve water; quality and condition matter. Patients need caregivers and actual water. Caravans need provisions. Reserve rations for emergencies; release them when needed. Reserves start empty; no free water.
-
 [img]https://ternarylabs.io/s/a/5.png[/img]
-
 Furnish a working home: sleeping frames, tables, supply racks, archives, glowglobes and firepits. Make room for medical care and recreation.
-
 [img]https://ternarylabs.io/s/a/7.png[/img]
-
 [img]https://ternarylabs.io/s/a/6.jpg[/img]
-
 Practice dummies offer recreation and basic melee training for non-pacifist novices, not unlimited expert training.
-
 [img]https://ternarylabs.io/s/a/8.png[/img]
-
 Build an Imperial foothold with powered condensers, bunks, a galley, irrigated planters and reserve power.
-
 [img]https://ternarylabs.io/s/a/9.png[/img]
-
 Imperial foundations cost 12 steel and 8 sandstone blocks per tile. The transport stays grounded; ornithopters can fly.
-
 [img]https://ternarylabs.io/s/a/10.png[/img]
-
 Grow pundi rice and Fremen wheat in reclaimed planting beds. Preserve staples, gather medicinals and brew tea or spice coffee.
-
 [img]https://ternarylabs.io/s/a/12.png[/img]
-
 [img]https://ternarylabs.io/s/a/11.png[/img]
-
 Coffee uses grain, water and spice for recreation and a modest mood benefit. It is not a meal or emergency drink; its melange exposure counts. Cloth and water make field dressings: basic medicine, not a substitute for stronger treatment.
-
 [img]https://ternarylabs.io/s/a/13.png[/img]
-
 Grow fiber and weave cloth for clothing, medicine and equipment. Research stonecutting, metalworking and component workshops.
-
 [img]https://ternarylabs.io/s/a/16.png[/img]
-
 [img]https://ternarylabs.io/s/a/14.png[/img]
-
 [img]https://ternarylabs.io/s/a/15.png[/img]
-
 A maintenance loom uses fiber and crafting work to mend eligible unworn clothing, including stillsuits. Weapons, shields and heavy armour are excluded.
 Power the settlement with sun-cells, arrays, sand turbines, vent plants and fusion equipment.
-
 [img]https://ternarylabs.io/s/a/17.png[/img]
-
 Harvest, process and trade spice. Melange brings benefits and dependence. Solari and cargo remain physical goods; contracts require provisioned caravans and delivery.
-
 [img]https://ternarylabs.io/s/a/19.png[/img]
-
 [img]https://ternarylabs.io/s/a/18.png[/img]
-
 Pack 30 raw spice and cloth into a lighter sealed bale. Unpack for raw-spice recipes and deliveries. A harvester’s harness speeds mining and plant work but slows movement and competes with a shield’s belt slot.
-
 [img]https://ternarylabs.io/s/a/20.png[/img]
-
 Equip stillsuits, headwraps, reclamation masks, Sardaukar armour or smuggler coats. Check suit condition before travel.
-
-[img]https://ternarylabs.io/s/a/21.png[/img]
-
+[img]https://ternarylabs.io/s/a/21b.png[/img]
 [img]https://ternarylabs.io/s/a/22.png[/img]
-
 Atreides and Harkonnen bring uniforms, armour, helmets, mantles, interiors, House biographies and equipment traders. Add missing Houses through SoA settings.
-
 [img]https://ternarylabs.io/s/a/23.png[/img]
-
 Meet Fremen sietches, Imperial forces, Landsraad interests, CHOAM, smugglers, basin communities and spice raiders. Settlements include local water supplies. Generated councils and concessions are SoA interpretations.
-
 [img]https://ternarylabs.io/s/a/24.png[/img]
-
 Holtzman fields change the fight. Civilian, standard and reinforced belts offer different reserves and progression.
-
 [img]https://ternarylabs.io/s/a/26.png[/img]
-
 [img]https://ternarylabs.io/s/a/25.jpg[/img]
-
 Enabled fields rise for combat and lower during ranged aiming, firing and recovery. Wearers can still shoot. Fast impacts drain energy and delay recharge; disengaging lets defenders recover.
 Skilled melee fighters can attempt deliberate slow-blade penetration. Drillshot darts penetrate after a delay; ordinary fast darts do not all bypass fields.
 Heat, explosions and EMP remain threats. Lasgun–shield contact causes a local gameplay explosion. Flamethrowers spray fuel-fed fire at close range, with startup/cutoff audio.
-
 [img]https://ternarylabs.io/s/a/27.png[/img]
-
 Build an eight-seat ornithopter under Architect > Vehicles. Use native loading controls, a colonist pilot, chemfuel and a clear 13 by 9 pad. Carry fuel to get home.
-
 [img]https://ternarylabs.io/s/a/29.png[/img]
-
 [img]https://ternarylabs.io/s/a/28.jpg[/img]
-
 Reposition locally for 8 fuel or fly between surface tiles. Construction 8 services damage. Animated blades, folding gear and audio; no Odyssey required.
 Watch for wormsign and Makers. Rock offers refuge; thumpers influence the danger. Muad’Dib, kulon and sand terrapins share the desert.
-
 [img]https://ternarylabs.io/s/a/30.png[/img]
-
 Earn recognition and keep playing.
-
 [img]https://ternarylabs.io/s/a/31.png[/img]
-
 [b]Fremen charter:[/b] request consignments through powered comms. Deliveries and industrial spice research open a charter petition; complete its shipment.
 [b]Imperial commission:[/b] accept supply duties and develop modular fabrication toward a permanent commission. Rewards arrive with the caravan; failed duties cost goodwill. Service is optional.
 [b]Faction technology:[/b] Fremen and Imperial research follow distinct branches. Foreign technical integration and engineering dossiers open crossover paths; studying a dossier does not finish the research.
-
 [img]https://ternarylabs.io/s/a/32.png[/img]
-
 [b]Public alpha:[/b] Windows x64; RimWorld 1.6 / 1.7 unstable, with separate assemblies. See current package notes for exact builds.
-
 Load [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url] → Core → Sands of Arrakis. Disable DLC and other mods for the supported setup. Use one SoA copy, start a new colony and keep backups.
 Survival, industry, combat, transport and progression are playable. Long-campaign balance and presentation remain in testing; native work, social and medical systems remain.
 Flight combat, ground vehicles, worm riding and off-world travel remain outside Core alpha. Broad DLC, Combat Extended and third-party compatibility are not certified. Updates do not rebuild bases.
-
 [img]https://ternarylabs.io/s/a/33.png[/img]
-
 [url=https://ternarylabs.io/#/sandsofarrakiswiki][b]Visit the SoA Wiki[/b][/url] for the full catalogue, recipes and mechanics.
-
 [b]Feedback:[/b] use [url=https://steamcommunity.com/sharedfiles/filedetails/discussions/3836468887]Workshop discussions[/url] or comments. Include versions, scenario, mods, steps and expected/actual behaviour. KNOWN_ISSUES.md is in the installed mod folder.
 [b]Images:[/b] actual mod assets and their original source masters; staged in-game captures with the HUD hidden. Items are scaled independently; materials and colours vary in play.
 By Ternary Labs + Codex / Justin’s Garage.
