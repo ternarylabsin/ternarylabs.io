@@ -230,7 +230,7 @@
     "playerCraftable": true,
     "tradeable": true
   },
-  "description": "A stillsuit seals the body inside a moisture-recovery layer, making long work periods and crossings possible on Arrakis. At Normal quality and full condition, the suit alone reclaims about 60% of water loss.\n\nWear it with a compatible head seal, keep it in good condition and carry drinking water. The suit reduces demand rather than replacing the colony’s water supply.",
+  "description": "A stillsuit seals the body inside a moisture-recovery layer, making long work periods and crossings possible on Arrakis. At Normal quality and full condition, the suit alone reclaims about 60% of water loss.\n\nWear it with a compatible head seal, keep it in good condition and carry drinking water. The suit reduces demand rather than replacing the colony’s water supply.\n\nWith Biotech, children can wear the suit and either head seal. Babies cannot wear it.",
   "display": {
     "featuredStats": [
       "SoA_WaterRetention",
@@ -319,7 +319,11 @@
       "tags": [
         "SoA_Fremen"
       ],
-      "wornGraphicPath": "Things/Pawn/Humanlike/Apparel/Stillsuit/Stillsuit"
+      "wornGraphicPath": "Things/Pawn/Humanlike/Apparel/Stillsuit/Stillsuit",
+      "developmentalStageFilter": [
+        "Child",
+        "Adult"
+      ]
     },
     "armor": {
       "ArmorRating_Blunt": 0.08,
@@ -359,7 +363,7 @@
       "SoA_WaterRetention": 0.6
     },
     "survivalRole": {
-      "body": "Reduced water demand extends the time between drinks during hauling, harvesting and travel. Shelter and cooler conditions still matter, especially during exposed work in the hottest hours."
+      "body": "Reduced water demand extends the time between drinks during hauling, harvesting and travel. Shelter and cooler conditions still matter, especially during exposed work in the hottest hours.\n\nChildren with Biotech can wear the stillsuit and pair it with either the stillsuit headwrap or the full Fremen reclamation mask. These head seals are alternatives and cannot be stacked. Babies are excluded. The child suit uses its existing directional artwork; quality and condition affect water retention in the same way as adult suits."
     },
     "water": {
       "qualityScalesOwnContributionOnly": true,
