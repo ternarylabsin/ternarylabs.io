@@ -79,6 +79,7 @@ export default function WikiHomePage() {
             <a className="soa-roadmap-home-link soa-roadmap-home-link--primary" href={WIKI_WORKSHOP_URL} target="_blank" rel="noreferrer">
               Get the public alpha on Steam
             </a>
+            <Link className="soa-roadmap-home-link" to={wikiPath('bloodlines')}>Bloodlines · December 18, 2026</Link>
             <Link className="soa-roadmap-home-link" to={wikiPath('roadmap')}>
               Development roadmap
             </Link>
