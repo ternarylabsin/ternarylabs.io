@@ -142,6 +142,8 @@ export const projects: Project[] = [
     mediaIconUrl: `${import.meta.env.BASE_URL}project-media/sands-of-arrakis-mod-icon.png`,
     mediaIconFit: 'contain',
     galleryImageUrls: [
+      `${import.meta.env.BASE_URL}wiki/soa/branding/Preview.png`,
+      `${import.meta.env.BASE_URL}project-media/bloodlines/cover-rendered-20261214.jpg`,
       `${import.meta.env.BASE_URL}project-media/soa-workshop/01-sietch-refuge.jpg`,
       `${import.meta.env.BASE_URL}project-media/soa-workshop/02-sietch-life.jpg`,
       `${import.meta.env.BASE_URL}project-media/soa-workshop/03-imperial-outpost.jpg`,
@@ -152,7 +154,7 @@ export const projects: Project[] = [
       `${import.meta.env.BASE_URL}project-media/soa-workshop/08-sandworm-breach.jpg`,
     ],
     galleryDisplay: 'landscape',
-    availabilityNote: 'Public alpha on Steam Workshop for RimWorld 1.6 and 1.7 unstable. Gallery: staged in-game captures with the HUD hidden.',
+    availabilityNote: 'Public alpha on Steam Workshop for RimWorld 1.6 and 1.7 unstable. Gallery includes illustrated covers and staged in-game captures with the HUD hidden. Bloodlines is coming December 18, 2026.',
     storeUrl: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3836468887',
     storeLabel: 'Get the public alpha on Steam',
     wikiHref: '/sandsofarrakiswiki',
