@@ -1,3 +1,5 @@
+import { BLOODLINES_WORKSHOP_URL, WIKI_WORKSHOP_URL } from '../wiki/constants'
+
 export interface Project {
   slug: string
   displayName: string
@@ -12,6 +14,7 @@ export interface Project {
   featured?: boolean
   storeUrl?: string
   storeLabel?: string
+  additionalStoreLinks?: { url: string; label: string }[]
   wikiHref?: string
   wikiLabel?: string
   mediaIconUrl?: string
@@ -55,7 +58,7 @@ export const projects: Project[] = [
     shortSummary:
       'Build a sietch or an Imperial foothold, secure water, harvest spice, and survive the open sand in this Dune-inspired RimWorld public alpha.',
     longSummary:
-      'Sands of Arrakis is a Dune-inspired RimWorld total conversion in public alpha. Establish a desert colony around physical water supplies, spice gathering and trade, faction equipment, and research-driven progression. Fremen and Imperial starts offer different paths through settlement building, industry, combat, and campaign progression. The alpha remains in development; see the Workshop page for the supported RimWorld version, setup, and current limitations.',
+      'Sands of Arrakis is a Dune-inspired RimWorld total conversion in public alpha. Establish a desert colony around physical water supplies, spice gathering and trade, faction equipment, and research-driven progression. Fremen and Imperial starts offer different paths through settlement building, industry, combat, and campaign progression. With Bloodlines of the Imperium, you can raise heirs, train a Mentat, build a thinking machine or help a ghola recover memories.',
     platforms: ['PC', 'RimWorld Mod'],
     capabilities: [
       'Raw spice and refined melange resource loop for survival and progression',
@@ -82,9 +85,10 @@ export const projects: Project[] = [
       `${import.meta.env.BASE_URL}project-media/soa-workshop/08-sandworm-breach.jpg`,
     ],
     galleryDisplay: 'landscape',
-    availabilityNote: 'Public alpha on Steam Workshop for RimWorld 1.6 and 1.7 unstable. Gallery includes illustrated covers and staged in-game captures with the HUD hidden. Bloodlines is coming December 18, 2026.',
-    storeUrl: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3836468887',
-    storeLabel: 'Get the public alpha on Steam',
+    availabilityNote: 'Core supports RimWorld 1.6 and 1.7 with Harmony. Bloodlines of the Imperium is a separate early alpha available for testing on RimWorld 1.7 only. It requires Harmony, Biotech and Sands of Arrakis Core. Load Bloodlines after Core. The gallery includes illustrated covers and staged in-game captures with the HUD hidden.',
+    storeUrl: WIKI_WORKSHOP_URL,
+    storeLabel: 'Core on Steam Workshop',
+    additionalStoreLinks: [{ url: BLOODLINES_WORKSHOP_URL, label: 'Bloodlines on Steam Workshop' }],
     wikiHref: '/sandsofarrakiswiki',
     wikiLabel: 'Open Sands of Arrakis Wiki',
     confidential: false,

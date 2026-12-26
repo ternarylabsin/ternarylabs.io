@@ -165,9 +165,13 @@ export default function ProjectDetailPage() {
 
           {(project.storeUrl || project.wikiHref || project.availabilityNote) && (
             <div style={{ display: 'flex', gap: '0.9rem', flexWrap: 'wrap', alignItems: 'center', marginTop: '1.5rem' }}>
-              {project.storeUrl && (
+              {project.storeUrl && [
+                { url: project.storeUrl, label: project.storeLabel ?? 'View app' },
+                ...(project.additionalStoreLinks ?? []),
+              ].map(({ url, label }) => (
                 <a
-                  href={project.storeUrl}
+                  key={url}
+                  href={url}
                   target="_blank"
                   rel="noreferrer"
                   style={{
@@ -183,9 +187,9 @@ export default function ProjectDetailPage() {
                     border: '1px solid rgba(125,249,255,0.25)',
                   }}
                 >
-                  {project.storeLabel ?? 'View app'} ↗
+                  {label} ↗
                 </a>
-              )}
+              ))}
               {project.wikiHref && (
                 <Link
                   to={project.wikiHref}

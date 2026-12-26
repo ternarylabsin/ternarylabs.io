@@ -8,7 +8,7 @@ import {
   loadManifest,
   typesWithPublicContent,
 } from '../data'
-import { CATEGORY_DESCRIPTIONS, categoryLabel, wikiPath, WIKI_MOD_BANNER, WIKI_TITLE, WIKI_WORKSHOP_URL, WIKI_DISCUSSIONS_URL } from '../constants'
+import { BLOODLINES_WORKSHOP_URL, CATEGORY_DESCRIPTIONS, categoryLabel, wikiPath, WIKI_MOD_BANNER, WIKI_TITLE, WIKI_WORKSHOP_URL, WIKI_DISCUSSIONS_URL } from '../constants'
 import type { WikiIndex, WikiManifest } from '../types'
 import { EntityCardGrid } from '../components/EntityCard'
 
@@ -77,26 +77,31 @@ export default function WikiHomePage() {
           </p>
           <div className="soa-roadmap-home-actions">
             <a className="soa-roadmap-home-link soa-roadmap-home-link--primary" href={WIKI_WORKSHOP_URL} target="_blank" rel="noreferrer">
-              Get the public alpha on Steam
+              Core on Steam Workshop
             </a>
-            <Link className="soa-roadmap-home-link" to={wikiPath('bloodlines')}>Bloodlines � December 18, 2026</Link>
+            <a className="soa-roadmap-home-link" href={BLOODLINES_WORKSHOP_URL} target="_blank" rel="noreferrer">
+              Bloodlines on Steam Workshop
+            </a>
+            <Link className="soa-roadmap-home-link" to={wikiPath('bloodlines')}>Bloodlines player guide</Link>
             <Link className="soa-roadmap-home-link" to={wikiPath('roadmap')}>
               Development roadmap
             </Link>
             <a className="soa-roadmap-home-link" href={WIKI_DISCUSSIONS_URL} target="_blank" rel="noreferrer">
-              Report a problem or share an idea
+              Discuss Core
             </a>
             <Link className="soa-roadmap-home-link" to="/projects/sands-of-arrakis">
               About the mod
             </Link>
           </div>
           <p>
-            <strong>Public alpha setup:</strong> Windows x64, RimWorld 1.6.4871 or
-            1.7.5021 (unstable), with Harmony → Core → one copy of Sands of Arrakis.
-            The Workshop package selects the assembly for your game version. Leave DLC
-            and other mods disabled for the supported setup. Start a new SoA colony;
-            the established mountain sietch requires a mountainous tile. See the included
-            INSTALL.md, TESTING.md and KNOWN_ISSUES.md for the current release details.
+            <strong>Sands of Arrakis Core</strong> is in public alpha for Windows x64.
+            Use RimWorld 1.6 or 1.7 with Harmony. All official expansions are optional for Core.
+            Choose a mountainous tile for the Established Mountain Sietch.
+          </p>
+          <p>
+            <strong>Bloodlines of the Imperium</strong> is a separate early alpha available for
+            testing on RimWorld 1.7 only. It requires Harmony, Biotech and Sands of Arrakis Core.
+            Load Bloodlines after Sands of Arrakis and start a new colony.
           </p>
           <div className="soa-wiki-stat-strip">
             <div>

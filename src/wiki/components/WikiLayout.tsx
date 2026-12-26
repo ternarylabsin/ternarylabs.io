@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import {
+  BLOODLINES_WORKSHOP_URL,
   CATEGORY_ORDER,
   categoryLabel,
   wikiPath,
@@ -33,6 +34,9 @@ function WikiNav({
         <NavLink to={wikiPath()} end onClick={onNavigate}>
           Main page
         </NavLink>
+        <NavLink to={wikiPath('bloodlines')} onClick={onNavigate}>
+          Bloodlines
+        </NavLink>
         <NavLink to={wikiPath('roadmap')} onClick={onNavigate}>
           Roadmap
         </NavLink>
@@ -62,13 +66,16 @@ function WikiNav({
       <h2>Site</h2>
       <nav className="soa-wiki-nav">
         <a href={WIKI_WORKSHOP_URL} target="_blank" rel="noreferrer" onClick={onNavigate}>
-          Get the mod on Steam
+          Core on Steam
+        </a>
+        <a href={BLOODLINES_WORKSHOP_URL} target="_blank" rel="noreferrer" onClick={onNavigate}>
+          Bloodlines on Steam
         </a>
         <a href={WIKI_DISCUSSIONS_URL} target="_blank" rel="noreferrer" onClick={onNavigate}>
-          Workshop discussions
+          Core discussions
         </a>
         <a href={WIKI_COMMENTS_URL} target="_blank" rel="noreferrer" onClick={onNavigate}>
-          Workshop comments
+          Core comments
         </a>
         <Link to="/projects/sands-of-arrakis" onClick={onNavigate}>
           Project page
@@ -191,14 +198,16 @@ export default function WikiLayout({ categories, mechanicLinks }: WikiLayoutProp
 
           <div className="soa-wiki-main">
             <Outlet />
-            <footer className="soa-wiki-meta" aria-label="Feedback and support">
-              <strong>Problems, changes or ideas?</strong> Post in the{' '}
-              <a href={WIKI_DISCUSSIONS_URL} target="_blank" rel="noreferrer">Workshop discussions</a>
-              {' '}or{' '}
-              <a href={WIKI_COMMENTS_URL} target="_blank" rel="noreferrer">Workshop comments</a>.
-              {' '}For a bug, include your game version, the package ID from RELEASE.json,
-              scenario, mod list, reproduction steps, and what you expected to happen.
-            </footer>
+            {location.pathname.replace(/\/$/, '') !== wikiPath('bloodlines') && (
+              <footer className="soa-wiki-meta" aria-label="Feedback and support">
+                <strong>Problems, changes or ideas?</strong> Post in the{' '}
+                <a href={WIKI_DISCUSSIONS_URL} target="_blank" rel="noreferrer">Core discussions</a>,
+                {' '}<a href={WIKI_COMMENTS_URL} target="_blank" rel="noreferrer">Core comments</a>
+                {' '}or on the <a href={BLOODLINES_WORKSHOP_URL} target="_blank" rel="noreferrer">Bloodlines page</a>.
+                {' '}For a bug, include your game version, the package ID from Core’s RELEASE.json,
+                scenario, mod list, reproduction steps, and what you expected to happen.
+              </footer>
+            )}
           </div>
         </div>
       </div>

@@ -2,6 +2,7 @@ import { wikiPath } from './constants'
 
 export type RoadmapStatus =
   | 'implemented'
+  | 'alpha'
   | 'engineering'
   | 'next'
   | 'planned'
@@ -82,6 +83,11 @@ export const ROADMAP_STATUS_META: Record<
     label: 'Implemented',
     tone: 'implemented',
     description: 'Playable now and present in current Sands of Arrakis builds.',
+  },
+  alpha: {
+    label: 'Early alpha',
+    tone: 'engineering',
+    description: 'Available on Steam Workshop for testing. Balance and compatibility may change.',
   },
   engineering: {
     label: 'Engineering',
@@ -255,26 +261,27 @@ export const ROADMAP_BRANCHES: RoadmapNode[] = [
     subtitle: 'Dynasties, Bene Gesserit design, and engineered humanity',
     category: 'Generational and Biological Systems',
     description:
-      'Biotech becomes the vehicle for dynasties, heirs, Bene Gesserit bloodline programs, Tleilaxu experiments, and Dune-style human specialization.',
-    status: 'planned',
+      'The RimWorld 1.7 early alpha lets you raise heirs, train specialists, cultivate gholas and build independent machines.',
+    status: 'alpha',
     icon: 'dna',
     rimworldLayer: 'Biotech',
     rimworldDlc: 'RimWorld - Biotech',
     networkArea: 'bloodlines',
     keySystems: [
-      'Children, heirs, succession, and dynastic identity',
-      'Bene Gesserit bloodline tracking and political pressure',
+      'Children, heirs, guardians and household succession',
+      'Bene Gesserit training and inheritance tests',
       'Mentats, Suk doctors, and specialized human disciplines',
       'Gholas, Face Dancers, and Tleilaxu biology',
-      'Forbidden or politically dangerous machine-adjacent technology',
+      'Independent machines and operator-controlled workers',
     ],
-    dependencies: ['The Great Houses'],
-    unlocks: ['Long-term family campaigns', 'Prescient bloodline arcs', 'High-level political inheritance'],
+    dependencies: ['RimWorld 1.7', 'Harmony', 'Biotech', 'Sands of Arrakis Core'],
+    unlocks: ['Household succession', 'Specialist recruitment', 'Ghola memory work'],
     related: ['The Great Houses', 'The Prescient Path'],
     currentNotes: [
-      'This layer is about making long campaigns feel generational, political, and embodied rather than just wider in content count.',
-      'The human body should feel like technology in the Imperium, but never in a way that breaks Dune tone.',
+      'Load Bloodlines after Sands of Arrakis Core. Back up saves and start a new colony for testing.',
+      'Wider political inheritance and cross-expansion prescience stories remain longer-term goals.',
     ],
+    wikiLinks: [{ label: 'Bloodlines player guide and downloads', to: wikiPath('bloodlines') }],
   },
   {
     id: 'prescient-path',
@@ -379,7 +386,8 @@ export const ROADMAP_PHASES: RoadmapPhase[] = [
     title: 'Human Evolution',
     focus: 'Bloodlines of the Imperium',
     summary:
-      'Introduce dynasties, heirs, Bene Gesserit influence, Tleilaxu systems, Mentats, and long-campaign biological specialization.',
+      'Test family succession, specialist training and Tleilaxu systems across longer campaigns.',
+    statusLabel: 'Early alpha available',
   },
   {
     phase: 6,
@@ -409,7 +417,7 @@ export const ROADMAP_CROSSOVERS: RoadmapCrossover[] = [
     title: 'Bloodlines + Prescience',
     layers: ['Biotech', 'Anomaly'],
     summary:
-      'Inherited spice sensitivity, ancestral memory, and dangerous lineage outcomes turn genetics into narrative destiny.',
+      'A possible future crossover could connect inherited spice sensitivity and ancestral memory to prescient storylines.',
     systems: [
       'Other Memory',
       'Abomination',
@@ -521,29 +529,29 @@ export const ROADMAP_SYSTEMS: RoadmapSystemFamily[] = [
     id: 'bene-gesserit',
     title: 'Bene Gesserit',
     nodeId: 'bloodlines',
-    status: 'concept',
-    summary: 'A hidden long-game of training, lineage pressure, and social manipulation anchored in Dune logic.',
+    status: 'alpha',
+    summary: 'Train a Sister and prepare for the Water of Life ordeal with a physician.',
   },
   {
     id: 'mentats',
     title: 'Mentats',
     nodeId: 'bloodlines',
-    status: 'concept',
-    summary: 'Human specialization replaces machine convenience with trained analysis, planning, and interpretation.',
+    status: 'alpha',
+    summary: 'Train or hire a Mentat to interpret inheritance tests and plan across generations.',
   },
   {
     id: 'tleilaxu',
     title: 'Tleilaxu',
     nodeId: 'bloodlines',
-    status: 'concept',
-    summary: 'Gholas, Face Dancers, and engineered biology expand the unsettling edge of the Imperium.',
+    status: 'alpha',
+    summary: 'Bank cells, guide a ghola through awakening or use a Face Dancer to scout a hostile settlement.',
   },
   {
     id: 'dynasties',
     title: 'Dynasties',
     nodeId: 'bloodlines',
-    status: 'planned',
-    summary: 'Heirs, succession, marriage, and inheritance turn long campaigns into family histories.',
+    status: 'alpha',
+    summary: 'Raise heirs and appoint a regent when a child inherits the household.'
   },
   {
     id: 'prescience',
